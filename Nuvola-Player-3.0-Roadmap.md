@@ -8,7 +8,7 @@ Alpha - October 2014
 - [x] [Debian sid+jessie][debrepo]
 - [x] [Ubuntu 14.04][debrepo]
 - [ ] Ubuntu 14.10.
-- [ ] :construction: [Fedora 20][rpmrepo]
+- [x] [Fedora 20][rpmrepo]
 - [ ] Fedora 21.
 
 ### Packages of service integrations
