@@ -60,17 +60,20 @@ Alpha - October 2014
 
 ### Services
 
-* [ ] Bandcamp 
-* [ ] 8tracks
-* [ ] Hype Machine
-* [ ] Rdio
-* [ ] Spotify :question:
-* [ ] Groveshark Mobile :question:
-* [ ] Jango :question:
-* [ ] This is My Jam :question:
-* [ ] Amazon Cloud Player :question::question:
-* [ ] Pandora :question::question:
-* [ ] Logitech Media Server :question::question:
+* Maintained by [@fenryxo](https://github.com/fenryxo)
+    * [ ] Bandcamp 
+    * [ ] 8tracks
+    * [ ] Hype Machine
+* Not maintained by [@fenryxo](https://github.com/fenryxo), but can be adopted
+    * [ ] Rdio :question:
+    * [ ] Spotify :question:
+    * [ ] Groveshark Mobile :question:
+    * [ ] Jango :question:
+    * [ ] This is My Jam :question:
+* Not maintained by [@fenryxo](https://github.com/fenryxo) and cannot be adopted
+    * [ ] Amazon Cloud Player :question::question: (not available in Czech Republic)
+    * [ ] Pandora :question::question: (not available in Czech Republic)
+    * [ ] Logitech Media Server :question::question: (@fenryxo doesn't have LMS)
 
 ## Stable - December 24th, 2014
 
