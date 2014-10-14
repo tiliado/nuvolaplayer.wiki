@@ -1,6 +1,3 @@
-Nuvola Player 3.0 Roadmap
-=========================
-
 _If you are interested in a particular feature, **vote** for it on [Trello board](https://trello.com/b/drt5NKS1/nuvola-player-3)._
 
 Alpha - October 2014
