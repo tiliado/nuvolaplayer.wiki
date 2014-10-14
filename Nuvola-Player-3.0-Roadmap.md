@@ -8,7 +8,7 @@ Alpha - October 2014
 - [x] Debian sid+jessie.
 - [x] Ubuntu 14.04.
 - [ ] Ubuntu 14.10.
-- [ ] Fedora 20.
+- [ ] :construction: Fedora 20.
 - [ ] Fedora 21.
 
 ### Packages of service integrations
@@ -21,8 +21,8 @@ Alpha - October 2014
 ### Features
 
 * [x] Desktop notifications (GNOME, Unity, XFCE and other libnotify's friends)
-* [ ] Persistent notifications with playback controls (GNOME 3)
-* [ ] Lock screen notification with actions playback controls (GNOME 3)
+* [ ] :construction: Persistent notifications with playback controls (GNOME 3)
+* [ ] :construction: Lock screen notification with actions playback controls (GNOME 3)
 * [x] Legacy tray icon with playback controls
 * [x] Handling of media keys (GNOME, X Server grabbing)
 * [x] Configurable global keybindigs (X Server key grabbing)
