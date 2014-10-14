@@ -68,6 +68,9 @@ Alpha - October 2014
 * [ ] Groveshark Mobile :question:
 * [ ] Jango :question:
 * [ ] This is My Jam :question:
+* [ ] Amazon Cloud Player :question::question:
+* [ ] Pandora :question::question:
+* [ ] Logitech Media Server :question::question:
 
 ## Stable - December 24th, 2014
 
