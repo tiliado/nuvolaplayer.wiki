@@ -5,10 +5,10 @@ Alpha - October 2014
 *Public development versions.*
 
 ### Diorite & Nuvola Player packages
-- [x] Debian sid+jessie.
-- [x] Ubuntu 14.04.
+- [x] [Debian sid+jessie][debrepo]
+- [x] [Ubuntu 14.04][debrepo]
 - [ ] Ubuntu 14.10.
-- [ ] :construction: Fedora 20.
+- [ ] :construction: [Fedora 20][rpmrepo]
 - [ ] Fedora 21.
 
 ### Packages of service integrations
@@ -83,3 +83,7 @@ Alpha - October 2014
 * [ ] Translations.
 * [ ] Support of file downloads.
 * [ ] Header bar (client side decorations) :question:
+
+
+[debrepo]: https://tiliado.eu/nuvolaplayer/repository/deb/
+[rpmrepo]: https://tiliado.eu/nuvolaplayer/repository/rpm/
