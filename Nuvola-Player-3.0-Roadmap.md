@@ -31,7 +31,7 @@ Alpha - October 2014
 * [ ] MPRIS
 * [ ] GNOME Shell Media player indicator
 * [ ] Unity Sound Indicator
-* [ ] Format support status (?)
+* [ ] Format support status :question:
 
 ### Services
 
@@ -48,15 +48,15 @@ Alpha - October 2014
 * [ ] Debian Jessie & Sid
 * [ ] Ubuntu 14.04 & 14.10
 * [ ] Fedora 20 & 21
-* [ ] openSUSE (?)
-* [ ] Arch Linux (?)
+* [ ] openSUSE :question:
+* [ ] Arch Linux :question:
 
 ### Features
 
 * [ ] Proxy settings
 * [ ] Scrobbling to Last.fm
-* [ ] Lyrics fetching (?)
-* [ ] Zoom level (?)
+* [ ] Lyrics fetching :question:
+* [ ] Zoom level :question:
 
 ### Services
 
@@ -64,10 +64,10 @@ Alpha - October 2014
 * [ ] 8tracks
 * [ ] Hype Machine
 * [ ] Rdio
-* [ ] Spotify (?)
-* [ ] Groveshark Mobile (?)
-* [ ] Jango (?)
-* [ ] This is My Jam (?)
+* [ ] Spotify :question:
+* [ ] Groveshark Mobile :question:
+* [ ] Jango :question:
+* [ ] This is My Jam :question:
 
 ## Stable - December 24th, 2014
 
@@ -76,4 +76,4 @@ Alpha - October 2014
 * [ ] No outstanding bugs.
 * [ ] Translations.
 * [ ] Support of file downloads.
-* [ ] Header bar (client side decorations) (?)
+* [ ] Header bar (client side decorations) :question:
