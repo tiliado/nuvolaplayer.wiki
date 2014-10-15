@@ -12,10 +12,10 @@ Alpha - October 2014
 - [ ] Fedora 21.
 
 ### Packages of service integrations
-- [ ] Debian sid+jessie.
-- [ ] Ubuntu 14.04.
+- [x] Debian sid+jessie.
+- [x] Ubuntu 14.04.
 - [ ] Ubuntu 14.10.
-- [ ] Fedora 20.
+- [x] Fedora 20.
 - [ ] Fedora 21.
 
 ### Features
