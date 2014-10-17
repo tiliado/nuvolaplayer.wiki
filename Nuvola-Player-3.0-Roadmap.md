@@ -21,8 +21,8 @@ Alpha - October 2014
 ### Features
 
 * [x] Desktop notifications (GNOME, Unity, XFCE and other libnotify's friends)
-* [ ] :construction: Persistent notifications with playback controls (GNOME 3)
-* [ ] :construction: Lock screen notification with actions playback controls (GNOME 3)
+* [x] Persistent notifications with playback controls (GNOME 3)
+* [x] Lock screen notification with actions playback controls (GNOME 3)
 * [x] Legacy tray icon with playback controls
 * [x] Handling of media keys (GNOME, X Server grabbing)
 * [x] Configurable global keybindigs (X Server key grabbing)
