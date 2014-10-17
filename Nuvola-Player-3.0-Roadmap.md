@@ -28,6 +28,7 @@ Alpha - October 2014
 * [x] Configurable global keybindigs (X Server key grabbing)
 * [x] Navigation with extra mouse buttons
 * [x] Command line controller
+* [ ] :construction: Header bar (client side decorations)
 * [ ] MPRIS
 * [ ] GNOME Shell Media player indicator
 * [ ] Unity Sound Indicator
@@ -82,7 +83,6 @@ Alpha - October 2014
 * [ ] No outstanding bugs.
 * [ ] Translations.
 * [ ] Support of file downloads.
-* [ ] Header bar (client side decorations) :question:
 
 
 [debrepo]: https://tiliado.eu/nuvolaplayer/repository/deb/
