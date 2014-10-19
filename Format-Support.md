@@ -31,3 +31,23 @@ Other distributions
 -------------------
 
 Other distributions are not officially supported by Nuvola Player project. Refer to community documentation of your distribution to get help with Flash plugin installation.
+
+HTML5 Audio (MP3)
+=================
+
+Fedora 20
+---------
+
+Fedora 20 doesn't contain necessary MP3 audio decoder package in its repositories, so it cannot be installed automatically during installation of Nuvola Player. You have to manually install packages from a third party repository as described bellow.
+
+1. Install RPM Fusion repository (run as root)
+    ~~~~
+    yum localinstall --nogpgcheck \
+    http://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-stable.noarch.rpm \
+    http://download1.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-stable.noarch.rpm
+    ~~~~
+    
+2. Install GStreamer plugins to provide MP3 format support (run as root)
+    ~~~~
+    yum install gstreamer1-{libav,plugins-{good,ugly,bad-free}}
+    ~~~~
