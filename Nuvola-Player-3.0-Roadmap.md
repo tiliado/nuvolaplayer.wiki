@@ -83,7 +83,7 @@ Alpha - October 2014
 * [ ] No outstanding bugs.
 * [ ] Translations.
 * [ ] Support of file downloads.
-
+* [ ] [AppData file](http://people.freedesktop.org/~hughsient/appdata/) :question:
 
 [debrepo]: https://tiliado.eu/nuvolaplayer/repository/deb/
 [rpmrepo]: https://tiliado.eu/nuvolaplayer/repository/rpm/
