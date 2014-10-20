@@ -28,10 +28,10 @@ Alpha - October 2014
 * [x] Configurable global keybindigs (X Server key grabbing)
 * [x] Navigation with extra mouse buttons
 * [x] Command line controller
-* [ ] :construction: Header bar (client side decorations)
-* [ ] MPRIS
-* [ ] GNOME Shell Media player indicator
-* [ ] Unity Sound Indicator
+* [x] Header bar (client side decorations)
+* [ ] :construction: MPRIS
+* [ ] :construction: GNOME Shell Media player indicator
+* [ ] :construction: Unity Sound Indicator
 * [ ] Format support status :question:
 
 ### Services
