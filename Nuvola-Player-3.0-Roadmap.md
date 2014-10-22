@@ -32,7 +32,7 @@ Alpha - October 2014
 * [ ] :construction: MPRIS
 * [ ] :construction: GNOME Shell Media player indicator
 * [ ] :construction: Unity Sound Indicator
-* [ ] Format support status :question:
+* [ ] :construction: Format support status
 
 ### Services
 
