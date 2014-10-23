@@ -29,10 +29,10 @@ Alpha - October 2014
 * [x] Navigation with extra mouse buttons
 * [x] Command line controller
 * [x] Header bar (client side decorations)
-* [ ] :construction: MPRIS
-* [ ] :construction: GNOME Shell Media player indicator
-* [ ] :construction: Unity Sound Indicator
-* [ ] :construction: Format support status
+* [x] MPRIS
+* [x] GNOME Shell Media player indicator
+* [x] Unity Sound Indicator
+* [x] Format support status
 
 ### Services
 
