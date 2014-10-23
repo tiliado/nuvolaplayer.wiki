@@ -14,9 +14,9 @@ Alpha - October 2014
 ### Packages of service integrations
 - [x] Debian sid+jessie.
 - [x] Ubuntu 14.04.
-- [ ] Ubuntu 14.10.
+- [ ] :construction_worker: Ubuntu 14.10.
 - [x] Fedora 20.
-- [ ] Fedora 21.
+- [ ] :no_entry: Fedora 21.
 
 ### Features
 
