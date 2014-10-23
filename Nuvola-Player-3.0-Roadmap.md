@@ -7,9 +7,9 @@ Alpha - October 2014
 ### Diorite & Nuvola Player packages
 - [x] [Debian sid+jessie][debrepo]
 - [x] [Ubuntu 14.04][debrepo]
-- [ ] Ubuntu 14.10.
+- [ ] :construction_worker:  Ubuntu 14.10.
 - [x] [Fedora 20][rpmrepo]
-- [ ] Fedora 21.
+- [ ] :no_entry: Fedora 21.
 
 ### Packages of service integrations
 - [x] Debian sid+jessie.
