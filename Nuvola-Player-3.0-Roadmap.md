@@ -1,7 +1,7 @@
 _If you are interested in a particular feature, **vote** for it on [Trello board](https://trello.com/b/drt5NKS1/nuvola-player-3)._
 
-Alpha - October 2014
----------------------------
+October 2014 - Alpha
+--------------------
 *Public development versions.*
 
 ### Diorite & Nuvola Player packages
@@ -40,7 +40,7 @@ Alpha - October 2014
 * [x] Grooveshark
 * [x] Deezer
 
-## Beta - November 2014
+## November 2014 - Beta
 
 *Beta releases.*
 
@@ -48,7 +48,8 @@ Alpha - October 2014
 
 * [ ] Debian Jessie & Sid
 * [ ] Ubuntu 14.04 & 14.10
-* [ ] Fedora 20 & 21
+* [ ] Fedora 20
+* [ ] Fedora 21 :question: blocker: [#2](../issues/2)
 * [ ] openSUSE :question:
 * [ ] Arch Linux :question:
 
@@ -76,7 +77,7 @@ Alpha - October 2014
     * [ ] Pandora :question::question: (not available in Czech Republic)
     * [ ] Logitech Media Server :question::question: (@fenryxo doesn't have LMS)
 
-## Stable - December 24th, 2014
+## December 2014 - Stable
 
 *Stable release.*
 
