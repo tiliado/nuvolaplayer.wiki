@@ -38,7 +38,7 @@ October 2014 - Alpha
 * [x] Grooveshark
 * [x] Deezer
 
-## November 2014 - Beta
+## December 2014 - Beta
 
 *Beta releases.*
 
@@ -48,8 +48,8 @@ October 2014 - Alpha
 * [ ] Ubuntu 14.04 & 14.10
 * [ ] Fedora 20
 * [ ] Fedora 21 :question: blocker: [#2](../issues/2)
-* [ ] openSUSE :question:
-* [ ] Arch Linux :question:
+* [ ] openSUSE :question: :question:
+* [ ] Arch Linux :question: :question:
 
 ### Features
 
@@ -68,14 +68,11 @@ October 2014 - Alpha
     * [ ] Rdio :question:
     * [ ] Spotify :question:
     * [ ] Groveshark Mobile :question:
-    * [ ] Jango :question:
-    * [ ] This is My Jam :question:
-* Not maintained by [@fenryxo](https://github.com/fenryxo) and cannot be adopted
-    * [ ] Amazon Cloud Player :question::question: (not available in Czech Republic)
-    * [ ] Pandora :question::question: (not available in Czech Republic)
-    * [ ] Logitech Media Server :question::question: (@fenryxo doesn't have LMS)
+    * [ ] Jango :construction_worker: Stefano Bagnatica :+1: 
+    * [ ] This is My Jam :construction_worker: Jan Vlnas :+1:
 
-## December 2014 - Stable
+
+## January 2015 - Stable
 
 *Stable release.*
 
@@ -83,6 +80,14 @@ October 2014 - Alpha
 * [ ] Translations.
 * [ ] Support of file downloads.
 * [ ] [AppData file](http://people.freedesktop.org/~hughsient/appdata/) :question:
+
+## Not Considered
+
+These services are not maintained by [@fenryxo](https://github.com/fenryxo) and cannot be adopted:
+
+* [ ] Amazon Cloud Player :question::question: (not available in Czech Republic)
+* [ ] Pandora :question::question: (not available in Czech Republic)
+* [ ] Logitech Media Server :question::question: (@fenryxo doesn't have LMS)
 
 [debrepo]: https://tiliado.eu/nuvolaplayer/repository/deb/
 [rpmrepo]: https://tiliado.eu/nuvolaplayer/repository/rpm/
