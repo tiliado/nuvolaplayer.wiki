@@ -1,5 +1,3 @@
-_If you are interested in a particular feature, **vote** for it on [Trello board](https://trello.com/b/drt5NKS1/nuvola-player-3)._
-
 October 2014 - Alpha
 --------------------
 *Public development versions.*
