@@ -40,9 +40,9 @@ October 2014 - Alpha
 * [x] Grooveshark
 * [x] Deezer
 
-## December 2014 - Beta
+## Beta releases
 
-*Beta releases.*
+Originally planned for **November 2014**. Did not happen because of [a low funding](https://tiliado.eu/nuvolaplayer/funding/).
 
 ### Packages
 
@@ -74,9 +74,9 @@ October 2014 - Alpha
     * [x] This is My Jam by Jan Vlnas
 
 
-## January 2015 - Stable
+## Stable release
 
-*Stable release.*
+Originally planned for **December 2014**. Did not happen because of [a low funding](https://tiliado.eu/nuvolaplayer/funding/).
 
 * [ ] No outstanding bugs.
 * [ ] Translations.
