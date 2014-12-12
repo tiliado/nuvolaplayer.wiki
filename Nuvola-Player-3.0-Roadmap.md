@@ -68,8 +68,8 @@ October 2014 - Alpha
     * [ ] Rdio :question:
     * [ ] Spotify :question:
     * [ ] Groveshark Mobile :question:
-    * [ ] Jango :construction_worker: Stefano Bagnatica :+1: 
-    * [ ] This is My Jam :construction_worker: Jan Vlnas :+1:
+    * [x] Jango by Stefano Bagnatica
+    * [x] This is My Jam by Jan Vlnas
 
 
 ## January 2015 - Stable
