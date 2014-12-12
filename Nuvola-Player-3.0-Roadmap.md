@@ -56,7 +56,7 @@ October 2014 - Alpha
 * [ ] Proxy settings
 * [ ] Scrobbling to Last.fm
 * [ ] Lyrics fetching :question:
-* [ ] Zoom level :question:
+* [x] Zoom level :question:
 
 ### Services
 
