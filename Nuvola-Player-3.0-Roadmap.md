@@ -50,22 +50,22 @@ Originally planned for **November 2014**. Did not happen because of [a low fundi
 * [ ] Ubuntu 14.04 & 14.10
 * [ ] Fedora 20
 * [ ] Fedora 21 :question: blocker: [#2](../issues/2)
-* [ ] openSUSE :question: :question:
-* [ ] Arch Linux :question: :question:
+* [ ] :no_entry: openSUSE (postponed)
+* [ ] :no_entry: Arch Linux (postponed)
 
 ### Features
 
-* [ ] Proxy settings
+* [ ] :no_entry: Proxy settings (postponed)
 * [ ] Scrobbling to Last.fm
 * [ ] Lyrics fetching :question:
-* [x] Zoom level :question:
+* [x] Zoom level
 
 ### Services
 
 * Maintained by [@fenryxo](https://github.com/fenryxo)
     * [ ] Bandcamp 
-    * [ ] 8tracks
-    * [ ] Hype Machine
+    * [ ] :no_entry: 8tracks (postponed)
+    * [ ] :no_entry: Hype Machine (postponed)
 * Not maintained by [@fenryxo](https://github.com/fenryxo), but can be adopted
     * [ ] Rdio :question:
     * [ ] Spotify :question:
@@ -79,8 +79,8 @@ Originally planned for **November 2014**. Did not happen because of [a low fundi
 Originally planned for **December 2014**. Did not happen because of [a low funding](https://tiliado.eu/nuvolaplayer/funding/).
 
 * [ ] No outstanding bugs.
-* [ ] Translations.
-* [ ] Support of file downloads.
+* [ ] :no_entry: Translations. (postponed)
+* [ ] :no_entry: Support of file downloads. (postponed)
 * [ ] [AppData file](http://people.freedesktop.org/~hughsient/appdata/) :question:
 
 ## Not Considered
