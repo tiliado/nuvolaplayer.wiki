@@ -1,3 +1,5 @@
+**Development is not as fast as it could be because a low funding. [Make a donation to speed it up :-)](https://tiliado.eu/nuvolaplayer/funding/)**
+
 October 2014 - Alpha
 --------------------
 *Public development versions.*
