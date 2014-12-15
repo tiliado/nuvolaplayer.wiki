@@ -44,35 +44,38 @@ October 2014 - Alpha
 
 Originally planned for **November 2014**. Did not happen because of [a low funding](https://tiliado.eu/nuvolaplayer/funding/).
 
-### Packages
+### High priority
 
-* [ ] Debian Jessie & Sid
-* [ ] Ubuntu 14.04 & 14.10
-* [ ] Fedora 20
-* [ ] Fedora 21 :question: blocker: [#2](../issues/2)
-* [ ] :no_entry: openSUSE (postponed)
-* [ ] :no_entry: Arch Linux (postponed)
+*These items must not be postponed.*
 
-### Features
-
-* [ ] :no_entry: Proxy settings (postponed)
+* [ ] Packages for Debian Jessie & Sid
+* [ ] Packages for Ubuntu 14.04 & 14.10
+* [ ] Packages for Fedora 20
 * [ ] Scrobbling to Last.fm
-* [ ] Lyrics fetching :question:
 * [x] Zoom level
 
-### Services
+### Medium priority
 
-* Maintained by [@fenryxo](https://github.com/fenryxo)
-    * [ ] Bandcamp 
-    * [ ] :no_entry: 8tracks (postponed)
-    * [ ] :no_entry: Hype Machine (postponed)
-* Not maintained by [@fenryxo](https://github.com/fenryxo), but can be adopted
-    * [ ] Rdio :question:
-    * [ ] Spotify :question:
-    * [ ] Groveshark Mobile :question:
-    * [x] Jango by Stefano Bagnatica
-    * [x] This is My Jam by Jan Vlnas
+*These items may be postponed.*
 
+* [ ] Packages for Fedora 21. Blocker: [#2](../issues/2)
+* [ ] Compatibility with Arch Linux. Blocker: [#2](../issues/2)
+* [ ] Lyrics fetching
+
+### Low priority
+
+*These items will probably be postponed.*
+
+* [ ] Rdio script
+* [ ] Spotify script
+* [ ] Groveshark Mobile script
+* [ ] Bandcamp script
+* [x] Jango script  by Stefano Bagnatica
+* [x] This is My Jam by Jan Vlnas
+* [ ] 8tracks script
+* [ ] Hype Machine script
+* [ ] Per-service network proxy settings
+* [ ] Support of file downloads.
 
 ## Stable release
 
@@ -80,7 +83,7 @@ Originally planned for **December 2014**. Did not happen because of [a low fundi
 
 * [ ] No outstanding bugs.
 * [ ] :no_entry: Translations. (postponed)
-* [ ] :no_entry: Support of file downloads. (postponed)
+ (postponed)
 * [ ] [AppData file](http://people.freedesktop.org/~hughsient/appdata/) :question:
 
 ## Not Considered
