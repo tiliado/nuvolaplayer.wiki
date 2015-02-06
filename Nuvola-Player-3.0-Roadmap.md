@@ -51,15 +51,15 @@ Originally planned for **November 2014**. Did not happen because of [a low fundi
 * [ ] Packages for Debian Jessie & Sid
 * [ ] Packages for Ubuntu 14.04 & 14.10
 * [ ] Packages for Fedora 20
-* [ ] Scrobbling to Last.fm
+* [x] Scrobbling to Last.fm
 * [x] Zoom level
 
 ### Medium priority
 
 *These items may be postponed.*
 
-* [ ] Packages for Fedora 21. Blocker: [#2](../issues/2)
-* [ ] Compatibility with Arch Linux. Blocker: [#2](../issues/2)
+* [x] Packages for Fedora 21. Blocker: [#2](../issues/2)
+* [x] Compatibility with Arch Linux. Blocker: [#2](../issues/2)
 * [ ] Lyrics fetching
 
 ### Low priority
