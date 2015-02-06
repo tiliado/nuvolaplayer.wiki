@@ -9,14 +9,14 @@ October 2014 - Alpha
 - [x] [Ubuntu 14.04][debrepo]
 - [x] [Ubuntu 14.10][debrepo]
 - [x] [Fedora 20][rpmrepo]
-- [ ] :no_entry: Fedora 21.
+- [x] Fedora 21.
 
 ### Packages of service integrations
 - [x] Debian sid+jessie.
 - [x] Ubuntu 14.04.
 - [x] Ubuntu 14.10.
 - [x] Fedora 20.
-- [ ] :no_entry: Fedora 21.
+- [x] Fedora 21.
 
 ### Features
 
