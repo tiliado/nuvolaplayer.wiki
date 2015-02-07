@@ -1,4 +1,4 @@
-This page contains link to various unofficial goodies provided by community. Feel free to edit this page.
+This page contains link to various unofficial goodies provided by the awesome open source community. Feel free to edit this page.
 
 Unofficial Packages
 -------------------
