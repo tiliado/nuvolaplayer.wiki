@@ -3,11 +3,13 @@
 Available Web App Scripts
 -------------------------
 
-* [Deezer](https://github.com/tiliado/nuvola-app-deezer) 2.2 - Jiří Janoušek
-* [Google Play Music](https://github.com/tiliado/nuvola-app-google-play) 5.0 - Jiří Janoušek
-* [Grooveshark](https://github.com/tiliado/nuvola-app-grooveshark) 4.0 - Jiří Janoušek
-* [Jango](https://github.com/tiliado/nuvola-app-jango) 2.0 - Stefano Bagnatica
-* [This is My Jam](https://github.com/tiliado/nuvola-app-this-is-my-jam) 2.0 - Jan Vlnas
+* [Deezer](https://github.com/tiliado/nuvola-app-deezer) - Jiří Janoušek
+* [Google Play Music](https://github.com/tiliado/nuvola-app-google-play) - Jiří Janoušek
+* [Grooveshark](https://github.com/tiliado/nuvola-app-grooveshark) - Jiří Janoušek
+* [Jango](https://github.com/tiliado/nuvola-app-jango) - Stefano Bagnatica
+* [Rdio](https://github.com/tiliado/nuvola-app-rdio) - Aaron Cripps
+* [Spotify](https://github.com/tiliado/nuvola-app-spotify) - Michael Nye
+* [This is My Jam](https://github.com/tiliado/nuvola-app-this-is-my-jam) - Jan Vlnas
 
 Install Web App Script
 ----------------------
