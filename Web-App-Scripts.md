@@ -14,6 +14,6 @@ Available Web App Scripts
 Install Web App Script
 ----------------------
 
-**Official** [Nuvola Player 3 repository](https://tiliado.eu/nuvolaplayer/repository/) provides packages of supported web app scripts with names starting with ``nuvolaplayer3-`` followed by name of the script, e.g. `nuvolaplayer3-google-play-music`. All available web app scripts are currently automatically installed when you install Nuvola Player :wink: 
+**Official** [Nuvola Player 3 repository](https://tiliado.eu/nuvolaplayer/repository/) provides packages of supported web app scripts with names starting with ``nuvolaplayer3-`` followed by name of the script, e.g. `nuvolaplayer3-google-play-music`. All available web app scripts are currently automatically installed when you install Nuvola Player in **Ubuntu**, **Debian** or **Fedora** :wink: However, they are not installed automatically in **Linux Mint** because it doesn't install recommended packages by default. You have to install package ``nuvolaplayer3-all-services`` manually.
 
 If you use **unofficial** Nuvola Player 3 package and its maintainer doesn't provide packages for web app scripts, you have to install them manualy: Clone repositories linked above and follow instructions in file `README.md`.
