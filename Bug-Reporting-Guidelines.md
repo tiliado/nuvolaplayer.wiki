@@ -57,4 +57,4 @@ Precisely describe
 1. Run command `nuvolaplayer3 --debug` in terminal.
 2. Perform steps that leads to your issue.
 3. Quit Nuvola Player.
-4. Copy the output from terminal and attach it to the bug report, preferably using [Github Gist service](https://gist.github.com/).
+4. Copy the complete output from terminal and attach it to the bug report, preferably using [Github Gist service](https://gist.github.com/).
