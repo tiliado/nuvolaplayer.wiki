@@ -13,8 +13,8 @@ PulseAudio has a magical `flat-volumes` option: `$ grep flat-volumes /etc/pulse/
 
 Definitions
 
-* The *input stream* is the audio stream produced by applications. One application can create one or more input streams. How the volume of these streams is interpreted depends on `flat-volumes` configuration option (see bellow).
-* The *output stream* is the audio stream produced by PulseAudio by mixing of input streams. Output stream is sent to a output device (sound card). The volume of the output stream is interpreted relative to the maximal possible volume of the output device (sound card).
+* The *input stream* (also called application stream or per-app stream) is the audio stream produced by applications. One application can create one or more input streams. How the volume of these streams (also called application volume or per-app volume) is interpreted depends on `flat-volumes` configuration option (see bellow).
+* The *output stream* (also called master/system stream) is the audio stream produced by PulseAudio by mixing of input streams. Output stream is sent to a output device (sound card). The volume of the output stream (also called master or system volume) is interpreted relative to the maximal possible volume of the output device (sound card).
 
 Flat volumes:
 * `flat-volumes = yes` (the default in most Linux distributions):
