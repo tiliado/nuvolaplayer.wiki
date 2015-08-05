@@ -2,6 +2,7 @@ This page contains links to long time issues that have not been fixed yet and of
 
 * [General Issues](#general-issues)
 * [Google Play Music](https://github.com/tiliado/nuvola-app-google-play/wiki/Known-Issues)
+* [Spotify](https://github.com/tiliado/nuvola-app-spotify/wiki/Known-Issues)
 
 General Issues
 --------------
