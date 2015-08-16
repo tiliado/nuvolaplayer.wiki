@@ -67,3 +67,15 @@ Precisely describe
 2. Perform steps that leads to your issue.
 3. Quit Nuvola Player.
 4. Copy the complete output from terminal and attach it to the bug report, preferably using [Github Gist service](https://gist.github.com/).
+
+Extra information
+-----------------
+
+### WebKitGtk MiniBrowser
+
+You may be asked to try to reproduce the issue in WebKitGtk MiniBrowser. In that case, run following command (in Debian/Ubuntu), type address of your streaming service and check whether the issue is reproducible.
+
+
+  
+* `/usr/lib/x86_64-linux-gnu/webkit2gtk-4.0/MiniBrowser` (64bit system)
+* `/usr/lib/i386-linux-gnu/webkit2gtk-4.0/MiniBrowser` (32bit system)
