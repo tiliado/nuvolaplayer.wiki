@@ -64,9 +64,10 @@ Precisely describe
 ### Debugging Output
 
 1. Run command `nuvolaplayer3 --debug` in terminal.
-2. Perform steps that leads to your issue.
-3. Quit Nuvola Player.
-4. Copy the complete output from terminal and attach it to the bug report, preferably using [Github Gist service](https://gist.github.com/).
+2. If there is a line "Nuvola Player 3 Beta instance is already running and will be activated", close all Nuvola Player instances and return to the step 1.
+3. Perform all steps that leads to your issue.
+4. Quit Nuvola Player.
+5. Copy the complete output from terminal and attach it to the bug report using [Github Gist service](https://gist.github.com/). Other paste services are useless as the logs gets deleted over time.
 
 Extra information
 -----------------
@@ -75,7 +76,6 @@ Extra information
 
 You may be asked to try to reproduce the issue in WebKitGtk MiniBrowser. In that case, run following command (in Debian/Ubuntu), type address of your streaming service and check whether the issue is reproducible.
 
-
-  
+ 
 * `/usr/lib/x86_64-linux-gnu/webkit2gtk-4.0/MiniBrowser` (64bit system)
 * `/usr/lib/i386-linux-gnu/webkit2gtk-4.0/MiniBrowser` (32bit system)
