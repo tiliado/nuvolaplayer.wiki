@@ -19,3 +19,27 @@ Arch Linux*       | 2.44.1-1           | 3.16.6-1              | 2.8.5-1
 - `*` - in development
 - **bold** - the oldest library (major + minor)
 - *italic* - the second oldest library (major + minor)
+
+Fedora 20 Deprecation
+---------------------
+
+We could use these new APIs:
+
+* [WebKitGTK+ 2.4](http://webkitgtk.org/reference/webkit2gtk/stable/api-index-2-4.html)
+  - Support for multiple web processes.
+  - DOM touch events support.
+  - Plugins cache.
+  - Process model API.
+  - TLS errors API.
+  - Lots of bugs fixed.
+
+* [GLib 2.40](https://developer.gnome.org/glib/stable/api-index-2-40.html)
+  - g_key_file_save_to_file, function in Key-value file parser
+  - g_option_context_parse_strv, function in Commandline option parser 
+  - GVariantDict, struct in GVariant, and related methods
+  - g_variant_parse_error_print_context, function in GVariant
+
+* [GIO 2.40](https://developer.gnome.org/gio/stable/api-index-2-40.html)
+  - GApplication::handle-local-options, object signal in GApplication, and related API
+  - GNotification, struct in GNotification, and related API
+  - GSubprocess, struct in GSubprocess, and related API
