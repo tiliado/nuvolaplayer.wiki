@@ -10,6 +10,8 @@ Available Web App Scripts
 * [Rdio](https://github.com/tiliado/nuvola-app-rdio) - Aaron Cripps
 * [Spotify](https://github.com/tiliado/nuvola-app-spotify) - Michael Nye
 * [This is My Jam](https://github.com/tiliado/nuvola-app-this-is-my-jam) - Jan Vlnas
+* [Mixcloud](https://github.com/tiliado/nuvola-app-mixcloud) - Samuel Mansour
+* [TuneIn](https://github.com/tiliado/nuvola-app-tunein) - Aurélien Jabot
 
 Install Web App Script
 ----------------------
