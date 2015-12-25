@@ -12,6 +12,7 @@ Available Web App Scripts
 * [This is My Jam](https://github.com/tiliado/nuvola-app-this-is-my-jam) - Jan Vlnas
 * [Mixcloud](https://github.com/tiliado/nuvola-app-mixcloud) - Samuel Mansour
 * [TuneIn](https://github.com/tiliado/nuvola-app-tunein) - Aurélien Jabot
+* [Yandex Music](https://github.com/tiliado/nuvola-app-yandex-music) - Jiří Janoušek
 
 Install Web App Script
 ----------------------
