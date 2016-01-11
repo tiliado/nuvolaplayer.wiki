@@ -79,3 +79,55 @@ You may be asked to try to reproduce the issue in WebKitGtk MiniBrowser. In that
  
 * `/usr/lib/x86_64-linux-gnu/webkit2gtk-4.0/MiniBrowser` (64bit system)
 * `/usr/lib/i386-linux-gnu/webkit2gtk-4.0/MiniBrowser` (32bit system)
+
+### Get Backtrace
+
+If Nuvola Player crashes with SIGSEGV (segmentation fault), it is necessary to obtain a backtrace (traceback).
+
+1. In Ubuntu/Debian, install debugging symbols: `sudo apt-get install libgtk-3-0-dbg libglib2.0-0-dbg nuvolaplayer3-dbg`
+
+2. Then open terminal and run command `gdb --args nuvolaplayer3 -D`, wait for a prompt `(gdb)` and type `run<Enter>`.
+3. Wait for Nuvola Player's start-up as it may take a few minutes depending on how many debugging symbol packages are installed.
+4. Reproduce your crash. You should see a message similar to "Program received signal SEGFAULT, Segmentation fault." and the `(gdb)` prompt.
+5. Type `bt<Enter>` to obtain the backtrace.
+6. Type `quit<Enter>` and then `y` to quit gdb.
+7. Copy the whole log. It should look like:
+
+```
+fenryxo@growlithe:~$ gdb --args nuvolaplayer3 -D
+GNU gdb (Debian 7.7.1+dfsg-5) 7.7.1
+Copyright (C) 2014 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.  Type "show copying"
+and "show warranty" for details.
+This GDB was configured as "x86_64-linux-gnu".
+Type "show configuration" for configuration details.
+For bug reporting instructions, please see:
+<http://www.gnu.org/software/gdb/bugs/>.
+Find the GDB manual and other documentation resources online at:
+<http://www.gnu.org/software/gdb/documentation/>.
+For help, type "help".
+Type "apropos word" to search for commands related to "word"...
+Reading symbols from nuvolaplayer3...Reading symbols from /usr/lib/debug//usr/bin/nuvolaplayer3...done.
+done.
+(gdb) run
+Starting program: /usr/bin/nuvolaplayer3 -D
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Program received signal SEGFAULT, Segmentation fault.
+g_logv (log_domain=0x5555555561d8 "Nuvola", log_level=G_LOG_LEVEL_ERROR, format=<optimized out>, args=args@entry=0x7fffffffde40) at /tmp/buildd/glib2.0-2.42.1/./glib/gmessages.c:1046
+1046	/tmp/buildd/glib2.0-2.42.1/./glib/gmessages.c: No such file or directory.
+(gdb) bt
+#0  g_logv (log_domain=0x5555555561d8 "Nuvola", log_level=G_LOG_LEVEL_ERROR, format=<optimized out>, args=args@entry=0x7fffffffde40) at /tmp/buildd/glib2.0-2.42.1/./glib/gmessages.c:1046
+#1  0x00007ffff73eef6f in g_log (log_domain=<optimized out>, log_level=<optimized out>, format=<optimized out>) at /tmp/buildd/glib2.0-2.42.1/./glib/gmessages.c:1079
+#2  0x0000555555555fe8 in nuvola_main (args=0x7fffffffe088, args_length1=1) at src/master/master.c:347
+#3  0x00007ffff6840b45 in __libc_start_main (main=0x555555555770 <main>, argc=2, argv=0x7fffffffe088, init=<optimized out>, fini=<optimized out>, rtld_fini=<optimized out>, stack_end=0x7fffffffe078) at libc-start.c:287
+#4  0x00005555555557a5 in _start ()
+(gdb) quit
+A debugging session is active.
+
+	Inferior 1 [process 27555] will be killed.
+
+Quit anyway? (y or n) y
