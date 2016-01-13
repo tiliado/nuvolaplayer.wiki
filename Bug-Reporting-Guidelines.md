@@ -84,7 +84,7 @@ You may be asked to try to reproduce the issue in WebKitGtk MiniBrowser. In that
 
 If Nuvola Player crashes with SIGSEGV (segmentation fault), it is necessary to obtain a backtrace (traceback).
 
-1. In Ubuntu/Debian, install debugging symbols: `sudo apt-get install libgtk-3-0-dbg libglib2.0-0-dbg nuvolaplayer3-dbg`
+1. In Ubuntu/Debian, install gdb and debugging symbols: `sudo apt-get install gdb libgtk-3-0-dbg libglib2.0-0-dbg nuvolaplayer3-dbg`.
 
 2. Then open terminal and run command `gdb --args nuvolaplayer3 -D`, wait for a prompt `(gdb)` and type `run<Enter>`.
 3. Wait for Nuvola Player's start-up as it may take a few minutes depending on how many debugging symbol packages are installed.
