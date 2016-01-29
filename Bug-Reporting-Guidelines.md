@@ -80,6 +80,15 @@ You may be asked to try to reproduce the issue in WebKitGtk MiniBrowser. In that
 * `/usr/lib/x86_64-linux-gnu/webkit2gtk-4.0/MiniBrowser` (64bit system)
 * `/usr/lib/i386-linux-gnu/webkit2gtk-4.0/MiniBrowser` (32bit system)
 
+### Memory usage
+
+Post output of the following command:
+
+```
+top -n 1 -p `pidof nuvolaplayer3` -p `pidof apprunner` \ 
+-p `pidof WebKitWebProcess` -p `pidof WebKitPluginProcess2`
+```
+
 ### Get Backtrace
 
 If Nuvola Player crashes with SIGSEGV (segmentation fault), it is necessary to obtain a backtrace (traceback).
