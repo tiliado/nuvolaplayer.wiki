@@ -1,6 +1,7 @@
 This page contains links to long time issues that have not been fixed yet and often require fixing a third-party library first.
 
 * [General Issues](#general-issues)
+* [Amazon Cloud Player](https://github.com/tiliado/nuvola-app-amazon-cloud-player/wiki/Known-Issues)
 * [Google Play Music](https://github.com/tiliado/nuvola-app-google-play-music/wiki/Known-Issues)
 * [Spotify](https://github.com/tiliado/nuvola-app-spotify/wiki/Known-Issues)
 * [TuneIn Radio](https://github.com/tiliado/nuvola-app-tunein/wiki/Known-Issues)
