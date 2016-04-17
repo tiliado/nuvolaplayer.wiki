@@ -5,6 +5,8 @@ Unofficial Packages
 
 * Pkgbuilds for **Arch Linux** by *Keerthan Jaic*: [nuvolaplayer-git](https://aur.archlinux.org/packages/nuvolaplayer-git/) and [diorite-git](https://aur.archlinux.org/packages/diorite-git/)
 
+* Info about PCLinuxOS packages https://github.com/tiliado/nuvolaplayer/wiki/Unofficial-PCLinuxOS-packages
+
 Unofficial Web App Scripts
 --------------------------
 
