@@ -140,6 +140,7 @@ A debugging session is active.
 	Inferior 1 [process 27555] will be killed.
 
 Quit anyway? (y or n) y
+```
 
 Troubleshooting
 ---------------
