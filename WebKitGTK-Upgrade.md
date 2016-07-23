@@ -1,4 +1,4 @@
-Nuvola Player uses the WebKitGTK web rendering library provided by your system in order to show an user interface of web apps. Unfortunately, distributions don't generally upgrade the WebKitGTK library until the next release of the whole distribution. As a result, web apps may stop working properly with older WebKitGTK libraries and an upgrade is necessary as described in the rest of this page.
+Nuvola Player uses the WebKitGTK web rendering library provided by your system in order to show a user interface of web apps. Unfortunately, distributions don't generally upgrade the WebKitGTK library until the next release of the whole distribution. As a result, web apps may stop working properly with older WebKitGTK libraries and an upgrade is necessary as described in the rest of this page.
 
 Ubuntu
 ------
