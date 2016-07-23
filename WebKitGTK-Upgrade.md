@@ -17,7 +17,8 @@ Debian
 There is an updated WebKitGTK package for Debian Jessie in [the Debian Backports repository](https://backports.debian.org/Instructions/). To install it, type following commands to a terminal window as root:
 
 ```
-echo 'deb http://ftp.debian.org/debian jessie-backports main' >> /etc/apt/sources.list
+echo 'deb http://ftp.debian.org/debian jessie-backports main' \
+>> /etc/apt/sources.list
 apt-get update
 apt-get install -t jessie-backports libwebkit2gtk-4.0-37
 ```
