@@ -7,6 +7,8 @@ Unofficial Packages
 
 * Info about PCLinuxOS packages https://github.com/tiliado/nuvolaplayer/wiki/Unofficial-PCLinuxOS-packages
 
+* Official ports for **FreeBSD** by *Alberto Villa*: [audio/nuvolaplayer] (http://www.freshports.org/audio/nuvolaplayer)
+
 Unofficial Web App Scripts
 --------------------------
 
