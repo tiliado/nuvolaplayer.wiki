@@ -15,7 +15,7 @@ Instalation
 Running and set-up
 ------------------
 
-These instructions assume that you have checked out the Diorite git repository at `~/projects/diorite` and the Nuvola git repository at `~/projects/nuvola`. Change these paths according your needs.
+These instructions assume that you have checked out the Diorite git repository at `~/projects/diorite`, the Nuvola git repository at `~/projects/nuvola` and the Nuvola SDK git repository at `~/projects/nuvolasdk`. Change these paths according to your needs.
 
 ### Steps to build Diorite
 
@@ -42,4 +42,15 @@ rebuild
 run
 run -a test
 ...
+```
+
+Steps to build Nuvola SDK
+-------------------------
+
+There is no need to build/install Nuvola SDK. However, you have to set a proper `PYTHONPATH` and use `python3 -m nuvolasdk` instead of a plain `nuvolasdk` (or create an alias). 
+
+```
+flatpak run --command=bash -d --filesystem=~/projects eu.tiliado.NuvolaCoreDeveloperKit
+export PYTHONPATH="$HOME/projects/nuvolasdk"
+alias nuvolasdk="python3 -m nuvolasdk"
 ```
