@@ -84,10 +84,21 @@ flatpak install nuvola eu.tiliado.Nuvola
 Step 3: Install and Launch Web App Scripts
 ------------------------------------------
 
-Note: There is currently only one script - Deezer.
+Note: Not all Nuvola apps have been packaged yet.
 
-Run as root:
-
-* Deezer: `flatpak install nuvola eu.tiliado.NuvolaAppDeezer`
+1. Run `flatpak remote-ls nuvola` to get a list of available Flatpaks, e.g.:
+     * eu.tiliado.Nuvola                      
+     * eu.tiliado.Nuvola.Debug                
+     * eu.tiliado.NuvolaApp8tracks            
+     * eu.tiliado.NuvolaAppAmazonCloudPlayer  
+     * eu.tiliado.NuvolaAppBandcamp           
+     * eu.tiliado.NuvolaAppDeezer             
+     * eu.tiliado.NuvolaAppGooglePlayMusic    
+     * eu.tiliado.NuvolaAppOwncloudMusic      
+     * eu.tiliado.NuvolaAppSiriusxm           
+     * eu.tiliado.NuvolaAppYandexMusic        
+     * eu.tiliado.NuvolaCoreDeveloperKit      
+     * eu.tiliado.NuvolaCoreDeveloperKit.Debug
+2. Then run as root `flatpak install nuvola FLATPAK_NAME` to instal a particular Flatpak.
 
 There should be new application launchers (one for Nuvola and one for each script) in an application drawer/menu/list/overview of your desktop environment. If there are none, try logging out and logging in. If you would like to launch Nuvola from a command line, type `flatpak run eu.tiliado.Nuvola`, `flatpak run eu.tiliado.NuvolaAppDeezer`, etc.
