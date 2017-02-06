@@ -15,30 +15,71 @@ Instalation
 Running and set-up
 ------------------
 
+### Check out git repositories
+
 These instructions assume that you have checked out the Diorite git repository at `~/projects/diorite`, the Nuvola git repository at `~/projects/nuvola` and the Nuvola SDK git repository at `~/projects/nuvolasdk`. Change these paths according to your needs.
+
+```
+mkdir ~/projects
+cd projects/
+git clone git@github.com:tiliado/diorite.git diorite
+git clone git@github.com:tiliado/nuvolaplayer.git nuvola
+git clone git@github.com:tiliado/nuvolasdk.git nuvolasdk
+```
+
+### Set Bash aliases and launch the CDK
+
+It is convenient to set following aliases (e.g. in `~/.bash_aliases`):
+
+```
+alias nuvolacdk="flatpak run -d --persist= --filesystem=~/projects eu.tiliado.NuvolaCoreDeveloperKit"
+alias nuvolacdk-sh="flatpak run --command=bash -d --persist= --filesystem=~/projects eu.tiliado.NuvolaCoreDeveloperKit"
+```
+
+In a new shell (or after `source ~/.bash_aliases`), you can type
+
+  * `nuvolacdk` to launch LxTerminal inside Nuvola CDK environment,
+  * or `nuvolacdk-sh` to launch Bash from Nuvola CDK environment but in the current terminal emulator.
+
+It might be helpful to configure Bash in the CDK:
+
+```
+$ nano ~/.bashrc
+# Change prompt
+export PS1="\$? \A \[\e[33m\]\w\[\e[m\]\n\\$ "
+# History - ignore duplicates and commands with leading spaces
+HISTCONTROL=ignoreboth
+
+$ . ~/.bashrc
+```
 
 ### Steps to build Diorite
 
+Build Diorite library inside the Nuvola CDK environment (`nuvolacdk`):
+
 ```
-flatpak run --command=bash -d --filesystem=~/projects eu.tiliado.NuvolaCoreDeveloperKit
 cd ~/projects/diorite
 . setup_env_linux.sh
 rebuild
 ```
 
-### Steps to build Nuvola
+Then set `DIORITE_PATH`:
 
 ```
-flatpak run --command=bash -d --filesystem=~/projects eu.tiliado.NuvolaCoreDeveloperKit
-cd ~/projects/nuvola
-. set_up_env.sh
+$ nano ~/.bashrc
+...
 export DIORITE_PATH="$HOME/projects/diorite"
-export PKG_CONFIG_PATH="$DIORITE_PATH/build"
-export VAPIDIR="$DIORITE_PATH/build"
-export C_INCLUDE_PATH="$DIORITE_PATH/build"
-export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:$DIORITE_PATH/build"
-export LIBRARY_PATH="$DIORITE_PATH/build"
-rebuild
+...
+$ . ~/.bashrc
+```
+
+### Steps to build Nuvola
+
+Make sure `DIORITE_PATH` is set in `~/.bashrc`. Then build Nuvola Player in a new Nuvola CDK shell (not in that of Diorite library).
+```
+cd ~/projects/nuvola
+. set_up_nuvolacdk.sh
+rebuild --tiliado-oauth2-client-id=""
 run
 run -a test
 ...
@@ -50,7 +91,11 @@ Steps to build Nuvola SDK
 There is no need to build/install Nuvola SDK. However, you have to set a proper `PYTHONPATH` and use `python3 -m nuvolasdk` instead of a plain `nuvolasdk` (or create an alias). 
 
 ```
-flatpak run --command=bash -d --filesystem=~/projects eu.tiliado.NuvolaCoreDeveloperKit
+$ nano ~/.bashrc
+...
 export PYTHONPATH="$HOME/projects/nuvolasdk"
 alias nuvolasdk="python3 -m nuvolasdk"
+...
+$ . ~/.bashrc
+$ nuvolasdk --help
 ```
