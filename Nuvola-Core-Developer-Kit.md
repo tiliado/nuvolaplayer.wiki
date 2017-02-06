@@ -82,6 +82,7 @@ cd ~/projects/nuvola
 rebuild --webkitgtk-supports-mse --tiliado-oauth2-client-id=""
 run
 run -a test
+run -A ~/project/my-nuvola-apps -a myapp_id
 ...
 ```
 
