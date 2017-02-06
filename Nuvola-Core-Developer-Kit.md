@@ -79,7 +79,7 @@ Make sure `DIORITE_PATH` is set in `~/.bashrc`. Then build Nuvola Player in a ne
 ```
 cd ~/projects/nuvola
 . set_up_nuvolacdk.sh
-rebuild --tiliado-oauth2-client-id=""
+rebuild --webkitgtk-supports-mse --tiliado-oauth2-client-id=""
 run
 run -a test
 ...
