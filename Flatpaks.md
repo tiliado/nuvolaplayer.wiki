@@ -56,7 +56,7 @@ dpkg -i xdg-desktop-portal-shim_1.0_amd64.deb
 
 ### Fedora 24 and newer
 
-A `flatpak` package is available in the repository, run `dnf install flatpak` as root/sudo.
+Flatpak as well as XDG Desktop Portal packages are available in the repository, run `dnf install flatpak xdg-desktop-portal xdg-desktop-portal-gtk` as root/sudo.
 
 ### Arch Linux
 
