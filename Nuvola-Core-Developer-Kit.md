@@ -71,7 +71,7 @@ Build Diorite library inside the Nuvola CDK environment (`nuvolacdk`):
 
 ```
 cd ~/projects/diorite
-. setup_env_linux.sh
+. setup_env.sh
 rebuild
 ```
 
