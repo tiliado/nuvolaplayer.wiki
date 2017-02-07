@@ -8,9 +8,21 @@
 Instalation
 -----------
 
-1. [Install Flatpak](./Flatpaks#step-1-install-flatpak)
-2. Add Nuvola Flatpak repository: `flatpak remote-add --from nuvola https://dl.tiliado.eu/flatpak/nuvola.flatpakrepo`
-3. Install the runtime: `flatpak install nuvola eu.tiliado.NuvolaCoreDeveloperKit`
+* [Install Flatpak](./Flatpaks#step-1-install-flatpak)
+* Add GNOME SDK repository and install GNOME Platform & SDK:
+
+````
+flatpak remote-add --from gnome https://sdk.gnome.org/gnome.flatpakrepo
+flatpak install gnome org.gnome.Platform//3.22
+flatpak install gnome org.gnome.Sdk//3.22
+````
+
+* Add Nuvola Flatpak repository and install Nuvola CDK:
+
+````
+flatpak remote-add --from nuvola https://dl.tiliado.eu/flatpak/nuvola.flatpakrepo
+flatpak install nuvola eu.tiliado.NuvolaCoreDeveloperKit
+```
 
 Running and set-up
 ------------------
@@ -86,8 +98,7 @@ run -A ~/project/my-nuvola-apps -a myapp_id
 ...
 ```
 
-Steps to build Nuvola SDK
--------------------------
+### Steps to build Nuvola SDK
 
 There is no need to build/install Nuvola SDK. However, you have to set a proper `PYTHONPATH` and use `python3 -m nuvolasdk` instead of a plain `nuvolasdk` (or create an alias). 
 
