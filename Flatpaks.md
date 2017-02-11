@@ -19,7 +19,7 @@ Step 1: Install Flatpak
 Flatpak and XDG Desktop Portal are available in the repository:
 
 ```
-apt-get install flatpak xdg-desktop-portal
+apt-get install flatpak xdg-desktop-portal xdg-desktop-portal-gtk
 ```
 
 ### Debian Jessie
@@ -29,11 +29,11 @@ Flatpak is available in [the backports repository](https://backports.debian.org)
 1. [Enable Debian Jessie Backports](https://backports.debian.org/Instructions/).
 2. Run `apt-get -t jessie-backports install flatpak`
 
-XDG Desktop Portal is not available in the repository and cannot be build on Jessie because of dependencies, but I've created a XDG Desktop Portal shim for Debian Jessie. Run as root:
+XDG Desktop Portal is not available in the repository and cannot be build on Jessie because of dependencies, but I've created a very basic implementation of the XDG Desktop Portal for Debian Jessie. Run as root:
 
 ```
-wget https://dl.tiliado.eu/flatpak/legacy/xdg-desktop-portal-shim_1.0_amd64.deb
-dpkg -i xdg-desktop-portal-shim_1.0_amd64.deb
+wget https://dl.tiliado.eu/flatpak/legacy/xdg-desktop-portal_0.0.2_amd64.deb
+dpkg -i xdg-desktop-portal_0.0.2_amd64.deb
 ```
 
 ### Ubuntu 16.04 and newer
