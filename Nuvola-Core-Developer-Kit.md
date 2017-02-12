@@ -21,7 +21,7 @@ flatpak install gnome org.gnome.Sdk//3.22
 
 ````
 flatpak remote-add --from nuvola https://dl.tiliado.eu/flatpak/nuvola.flatpakrepo
-flatpak install nuvola eu.tiliado.NuvolaCoreDeveloperKit
+flatpak install nuvola eu.tiliado.NuvolaCdk
 ```
 
 Running and set-up
@@ -44,8 +44,8 @@ git clone git@github.com:tiliado/nuvolasdk.git nuvolasdk
 It is convenient to set following aliases (e.g. in `~/.bash_aliases`):
 
 ```
-alias nuvolacdk="flatpak run -d --persist= --filesystem=~/projects eu.tiliado.NuvolaCoreDeveloperKit"
-alias nuvolacdk-sh="flatpak run --command=bash -d --persist= --filesystem=~/projects eu.tiliado.NuvolaCoreDeveloperKit"
+alias nuvolacdk="flatpak run -d --persist= --filesystem=~/projects eu.tiliado.NuvolaCdk"
+alias nuvolacdk-sh="flatpak run --command=bash -d --persist= --filesystem=~/projects eu.tiliado.NuvolaCdk"
 ```
 
 In a new shell (or after `source ~/.bash_aliases`), you can type
