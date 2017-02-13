@@ -49,8 +49,8 @@ XDG Desktop Portal is available since **Ubuntu 16.10**, run `apt-get install xdg
 For **Ubuntu 16.04**, XDG Desktop Portal Shim is necessary. Run as root/sudo:
 
 ```
-wget https://dl.tiliado.eu/flatpak/legacy/xdg-desktop-portal-shim_1.0_amd64.deb
-dpkg -i xdg-desktop-portal-shim_1.0_amd64.deb
+wget https://dl.tiliado.eu/flatpak/legacy/xdg-desktop-portal_0.0.2_amd64.deb
+dpkg -i xdg-desktop-portal_0.0.2_amd64.deb
 ```
 
 ### Fedora 24 and newer
