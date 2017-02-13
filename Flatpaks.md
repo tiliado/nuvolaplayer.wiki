@@ -8,7 +8,6 @@ About Flatpak
 Check out Nuvola 3.1 Flatpaks
 =============================
 
-* **☢ Warning ☢** Flatpack builds are experimental and there are still a lot of unresolved issues. 
 * **★ Note ★** The rolling releases are only available to [Nuvola Patrons](https://tiliado.eu/nuvolaplayer/funding/).
 
 Step 1: Install Flatpak
