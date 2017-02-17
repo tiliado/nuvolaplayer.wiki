@@ -20,12 +20,10 @@ flatpak install gnome org.gnome.Platform//3.22
 flatpak install gnome org.gnome.Sdk//3.22
 ````
 
-* Add Nuvola Flatpak repository and install Nuvola ADK:
-
-````
-flatpak remote-add --from nuvola https://dl.tiliado.eu/flatpak/nuvola.flatpakrepo
-flatpak install nuvola eu.tiliado.NuvolaAdk
-```
+* Add Nuvola Flatpak repository: `flatpak remote-add --from nuvola https://dl.tiliado.eu/flatpak/nuvola.flatpakrepo`
+* Then read [What's New in Master](https://github.com/tiliado/nuvolaplayer/wiki/What's-New-in-Master) to decide whether you want to install Nuvola ADK
+* from the master branch - `flatpak install nuvola eu.tiliado.NuvolaAdk//master`
+* or from the stable branch -  `flatpak install nuvola eu.tiliado.NuvolaAdk//stable`
 
 Running and set-up
 ------------------
