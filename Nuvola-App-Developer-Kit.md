@@ -1,8 +1,9 @@
-**Nuvola App Developer Kit** (Nuvola ADK) is Flatpak runtime for the development of Web App scripts for the Nuvola Apps runtime. (There is the [Nuvola Core Developer Kit](https://github.com/tiliado/nuvolaplayer/wiki/Nuvola-Core-Developer-Kit) for the development of Nuvola itself).
+**Nuvola App Developer Kit** (Nuvola ADK) is a Flatpak runtime for the development of Web App scripts for the Nuvola Apps runtime. (There is the [Nuvola Core Developer Kit](https://github.com/tiliado/nuvolaplayer/wiki/Nuvola-Core-Developer-Kit) for the development of Nuvola itself).
 
 The Nuvola ADK
 
 * contains a development version of Nuvola Apps including all dependencies;
+* TODO: contains Nuvola SDK, the build system for web app scripts;
 * is based on the same GNOME SDK runtime as the Nuvola Apps flatpak package for end users;
 * is easy to install;
 * and is mostly isolated from your system.
@@ -67,7 +68,7 @@ $ . ~/.bashrc
 
 ### Running Nuvola SDK
 
-TODO: Add prebuild SDK to the ADK
+TODO: Add prebuilt SDK to the ADK
 
 Git-clone Nuvola SDK to the `~/projects/nuvola-apps/nuvolasdk` directory and then create an alias inside Nuvola ADK:
 
@@ -80,3 +81,14 @@ alias nuvolasdk="python3 -m nuvolasdk"
 $ . ~/.bashrc
 $ nuvolasdk --help
 ```
+
+Running Nuvola Apps
+-------------------
+
+Type
+
+  * `nuvola -D` to run the Web app selector window
+  * `nuvola -D -a APPDID` to run an app with the id `APPID`
+  * `nuvola -D -A ~/projects/nuvola-apps -a APPDID` to run an app with the id `APPID` while setting the web app repository path to your working directory.
+
+Note: You can run also `nuvolaplayer3 ...` but this name is deprecated and is going to be removed in the next stable relese Nuvola Apps 4.0.
