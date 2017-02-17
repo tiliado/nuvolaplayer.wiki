@@ -3,7 +3,7 @@
 The Nuvola ADK
 
 * contains a development version of Nuvola Apps including all dependencies;
-* TODO: contains Nuvola SDK, the build system for web app scripts;
+* contains Nuvola SDK, the build system for web app scripts;
 * is based on the same GNOME SDK runtime as the Nuvola Apps flatpak package for end users;
 * is easy to install;
 * and is mostly isolated from your system.
@@ -66,17 +66,7 @@ $ . ~/.bashrc
 
 ### Running Nuvola SDK
 
-TODO: Add prebuilt SDK to the ADK
-
-Git-clone Nuvola SDK to the `~/projects/nuvola-apps/nuvolasdk` directory and then create an alias inside Nuvola ADK:
-
 ```
-$ nano ~/.bashrc
-...
-export PYTHONPATH="$HOME/projects/nuvola-apps/nuvolasdk"
-alias nuvolasdk="python3 -m nuvolasdk"
-...
-$ . ~/.bashrc
 $ nuvolasdk --help
 ```
 
