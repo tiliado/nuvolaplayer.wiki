@@ -1,9 +1,11 @@
-**Nuvola Core Developer Kit** (Nuvola CDK) is Flatpak runtime for the development of the Nuvola itself. Major benefits:
+**Nuvola Core Developer Kit** (Nuvola CDK) is Flatpak runtime for the development of the Nuvola itself. There is also [Nuvola App Developer Kit](https://github.com/tiliado/nuvolaplayer/wiki/Nuvola-App-Developer-Kit) for the development of Web App scripts for the Nuvola Apps runtime.
 
-* It contains all dependencies to build and run Nuvola.
-* It is based on the same GNOME SDK runtime as the Nuvola flatpak package.
-* It is easy to install.
-* It is mostly isolated from your system.
+Nuvola CDK
+
+* contains all dependencies to build and run Nuvola;
+* is based on the same GNOME SDK runtime as the Nuvola flatpak package;
+* is easy to install;
+* and is mostly isolated from your system.
 
 Instalation
 -----------
