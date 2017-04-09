@@ -56,9 +56,9 @@ All bug reports should contain following basic information. You have to be famil
 
 ### Your Nuvola Player Instance
 
-1. Specify precise version of Nuvola Player, e.g. "Nuvola Player 3 Beta 3.0.0+201504291825.56d3dbd".
+1. Specify precise version of Nuvola Player, e.g. "Nuvola Player 3 3.0.0+201504291825.56d3dbd".
    - You can find this information in the About dialog (Menu → About).
-   - You can use a command `nuvolaplayer3 --version` to obtain this information.
+   - You can use a command `flatpak run eu.tiliado.Nuvola --version` (for flatpak builds) or `nuvolaplayer3 --version` (for other builds) to obtain this information.
 2. Provide information about origin of your Nuvola Player instance, i.e. where did you install it from.
    - E.g. Ubuntu/Debian/Fedora repository at Tiliado.eu (stable or development?), Arch Linux AUR build (provide link), custom build from source code (provide build options you have used)
    - *Note that support for unofficial builds (those not coming from Ubuntu/Debian/Fedora repository at Tiliado.eu) might be limited.*
@@ -73,8 +73,15 @@ Precisely describe
 
 ### Debugging Output
 
-1. Run command `nuvolaplayer3 --debug` in terminal.
-2. If there is a line "Nuvola Player 3 Beta instance is already running and will be activated", close all Nuvola Player instances and return to the step 1.
+
+1. Flatpak buids:
+     -  Run `flatpak run eu.tiliado.Nuvola --debug` in the first terminal window.
+     -  Then run `flatpak run  eu.tiliado.NuvolaAppXXX --debug` in the second terminal window.
+     - Replace `NuvolaAppXXX` with the real application id, e.g. `NuvolaAppDeezer`. If you don't know the app id, type `NuvolaApp` and then the Tab key twice to list available options.
+
+    Other builds:
+      - Run command `nuvolaplayer3 --debug` in terminal.
+2. If there is a line "Nuvola Player 3 instance is already running and will be activated", close all Nuvola Player instances and return to the step 1.
 3. Perform all steps that leads to your issue.
 4. Quit Nuvola Player.
 5. Copy the complete output from terminal and attach it to the bug report using [Github Gist service](https://gist.github.com/). Other paste services are useless as the logs gets deleted over time.
