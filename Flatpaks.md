@@ -10,7 +10,7 @@ Check out Nuvola 3.1 Flatpaks
 
 * **★ Note ★** The rolling releases are only available to [Nuvola Patrons](https://tiliado.eu/nuvolaplayer/funding/).
 
-For installation instructions, [visit Nuvola Apps Repository Index](https://dl.tiliado.eu/nuvola-apps/) at https://dl.tiliado.eu/nuvola-apps/
+For installation instructions, [visit Nuvola Apps Repository Index](https://nuvola.tiliado.eu/) at https://nuvola.tiliado.eu/
 
 
 Older Instructions
