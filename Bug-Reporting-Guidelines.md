@@ -84,7 +84,7 @@ Precisely describe
 2. If there is a line "Nuvola Player 3 instance is already running and will be activated", close all Nuvola Player instances and return to the step 1.
 3. Perform all steps that leads to your issue.
 4. Quit Nuvola Player.
-5. Copy the complete output from terminal and attach it to the bug report using [Github Gist service](https://gist.github.com/). Other paste services are useless as the logs gets deleted over time.
+5. Copy the complete output from terminal, save it as a text file (*.txt) and attach it to the bug report.
 
 Extra information
 -----------------
