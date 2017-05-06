@@ -7,6 +7,11 @@ Nuvola CDK
 * is easy to install;
 * and is mostly isolated from your system.
 
+Questions & Feedback
+--------------------
+
+Having trouble? Are these instructions confusing? Do have a question? We'd like to help! [Post a question in the nuvola-player-devel mailing list](https://groups.google.com/d/forum/nuvola-player-devel).
+
 Instalation
 -----------
 
