@@ -48,8 +48,8 @@ git clone git@github.com:tiliado/nuvolasdk.git nuvolasdk
 It is convenient to set following aliases (e.g. in `~/.bash_aliases`):
 
 ```
-alias nuvolacdk="flatpak run -d --persist= --filesystem=~/projects eu.tiliado.NuvolaCdk"
-alias nuvolacdk-sh="flatpak run --command=bash -d --persist= --filesystem=~/projects eu.tiliado.NuvolaCdk"
+alias nuvolacdk="flatpak run -d --persist= --filesystem=~/projects --filesystem=~/.local/share/icons/hicolor eu.tiliado.NuvolaCdk"
+alias nuvolacdk-sh="flatpak run --command=bash -d --persist= --filesystem=~/projects --filesystem=~/.local/share/icons/hicolor eu.tiliado.NuvolaCdk"
 ```
 
 In a new shell (or after `source ~/.bash_aliases`), you can type
