@@ -10,19 +10,23 @@ Nuvola CDK
 Instalation
 -----------
 
-* [Install Flatpak](./Flatpaks#step-1-install-flatpak)
+* [Install Flatpak and XDG Desktop Portal](https://nuvola.tiliado.eu/#!nuvola!ubuntu!)
 * Add GNOME SDK repository and install GNOME Platform & SDK:
 
 ````
 flatpak remote-add --from gnome https://sdk.gnome.org/gnome.flatpakrepo
+# For stable branch of Nuvola CDK
 flatpak install gnome org.gnome.Platform//3.22
 flatpak install gnome org.gnome.Sdk//3.22
+# For master branch of Nuvola CDK
+flatpak install gnome org.gnome.Platform//3.24
+flatpak install gnome org.gnome.Sdk//3.24
 ````
 
 * Add Nuvola Flatpak repository: `flatpak remote-add --from nuvola https://dl.tiliado.eu/flatpak/nuvola.flatpakrepo`
-* Then read [What's New in Master](https://github.com/tiliado/nuvolaplayer/wiki/What's-New-in-Master) to decide whether you want to install Nuvola CDK
-* from the master branch - `flatpak install nuvola eu.tiliado.NuvolaCdk//master`
-* or from the stable branch -  `flatpak install nuvola eu.tiliado.NuvolaCdk//stable`
+* Then install Nuvola CDK from the master or stable branch.
+* From the master branch - `flatpak install nuvola eu.tiliado.NuvolaCdk//master`
+* From the stable branch -  `flatpak install nuvola eu.tiliado.NuvolaCdk//stable`
 
 Running and set-up
 ------------------
