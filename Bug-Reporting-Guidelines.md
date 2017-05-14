@@ -159,6 +159,59 @@ A debugging session is active.
 Quit anyway? (y or n) y
 ```
 
+Backtrace for Frozen WebKitWebProcess
+-------------------------------------
+
+These instructions are for the Deezer web app. You need to replace Deezer's identifier with the identifier of your particular script.
+
+ 1. Find out the name of Nuvola's flatpak remote. For example, it's `nuvola` in the following example. it may be also `eu.tiliado.Nuvola-origin`. This name is referenced to as `NUVOLA_REMOTE` from now on.
+
+        $ flatpak remote-list
+        flathub system            
+        gnome   system            
+        nuvola  system
+
+ 2. Install debugging symbols for your web app script. The Deezer's one are called `eu.tiliado.NuvolaAppDeezer.Debug`, the template is `eu.tiliado.NuvolaAppXxxx.Debug`. If you press the Tab key twice after `eu.tiliado.NuvolaApp`, shell should provide you with hints.
+        
+        $ sudo flatpak install NUVOLA_REMOTE eu.tiliado.NuvolaApp<TAB><TAB>
+        eu.tiliado.NuvolaApp8tracks            eu.tiliado.NuvolaAppKexp.Debug
+        eu.tiliado.NuvolaApp8tracks.Debug      eu.tiliado.NuvolaAppLogitechMediaServer
+        eu.tiliado.NuvolaAppAmazonCloudPlayer  eu.tiliado.NuvolaAppLogitechMediaServer.Debug
+        ...
+        $ sudo flatpak install NUVOLA_REMOTE eu.tiliado.NuvolaAppDeezer.Debug//stable
+
+ 3. Install GNOME SDK
+
+        $ sudo flatpak install gnome org.gnome.Sdk//3.24
+
+ 4. Create a temporary directory `tmpnuvola` in your home directory.
+
+        $ mkdir ~/nuvolatmp
+
+ 5. Enter the temporary directory and launch bash inside the environment of a web app script.
+
+        $ cd ~/nuvolatmp; flatpak run -d --command=bash --filesystem=~/nuvolatmp eu.tiliado.NuvolaAppDeezer
+
+ 6. Enable unlimited core dump.
+
+        $ ulimit -c unlimited
+
+ 7. Launch the web app script with `--debug` parameter, output redirection and background execution.
+
+        $ nuvola-app-<TAB>
+        $ nuvola-app-deezer --debug > log.txt 2>&1 &
+ 
+ 8. When you are sure that the WebKitWebProcess (the web page) is frozen, abort it.
+
+        $ pkill -SIGABRT WebKitWebProces
+
+ 9. There should be two files: `core` and `log.txt`.
+
+        $ ls
+        core  log.txt
+        [1]+  Done                    nuvola-app-deezer --debug > log.txt 2>&1
+
+
 Troubleshooting
 ---------------
 
