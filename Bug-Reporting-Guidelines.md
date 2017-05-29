@@ -287,3 +287,4 @@ Troubleshooting
 * Try to upgrade WebKitGTK+.
 * Use Adwaita theme.
 * `WEBKIT_DISABLE_COMPOSITING_MODE=1`
+* [Advanced backtrace](https://bug-172597-attachments.webkit.org/attachment.cgi?id=311229)
