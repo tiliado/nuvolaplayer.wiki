@@ -182,36 +182,41 @@ These instructions are for the Deezer web app. You need to replace Deezer's iden
 
  3. Install GNOME SDK
 
-        $ sudo flatpak install gnome org.gnome.Sdk//3.24 org.gnome.Sdk.Debug//3.24
+        $ sudo flatpak install gnome org.gnome.Sdk//3.24
+        $ sudo flatpak install gnome org.gnome.Sdk.Debug//3.24
 
  4. Create a temporary directory `tmpnuvola` in your home directory.
 
         $ mkdir ~/nuvolatmp
 
- 5. Enter the temporary directory and launch bash inside the environment of a web app script.
+ 5. Change coredump pattern:
+
+        $ sudo sysctl kernel.core_pattern=core
+
+ 6. Enter the temporary directory and launch bash inside the environment of a web app script.
 
         $ cd ~/nuvolatmp; flatpak run -d --command=bash --filesystem=~/nuvolatmp eu.tiliado.NuvolaAppDeezer
 
- 6. Enable unlimited core dump.
+ 7. Enable unlimited core dump.
 
         $ ulimit -c unlimited
 
- 7. Launch the web app script with `--debug` parameter, output redirection and background execution.
+ 8. Launch the web app script with `--debug` parameter, output redirection and background execution.
 
         $ nuvola-app-<TAB>
         $ nuvola-app-deezer --debug > log.txt 2>&1 &
  
- 8. When you are sure that the WebKitWebProcess (the web page) is frozen, abort it.
+ 9. When you are sure that the WebKitWebProcess (the web page) is frozen, abort it.
 
         $ pkill -SIGABRT WebKitWebProces
 
- 9. There should be two files: `core` and `log.txt`.
+10. There should be two files: `core` and `log.txt`.
 
         $ ls
         core  log.txt
         [1]+  Done                    nuvola-app-deezer --debug > log.txt 2>&1
 
-10. The core is probably too large to attach it on GitHub. Let's get backtrace from it - run `gdb -c core /app/libexec/webkit2gtk-4.0/WebKitWebProcess`, then wait a bit, type `bt<Enter>`, copy backtrace to a file and finally type `quit<ENter>exit<Enter>`.
+11. The core is probably too large to attach it on GitHub. Let's get backtrace from it - run `gdb -c core /app/libexec/webkit2gtk-4.0/WebKitWebProcess`, then wait a bit, type `bt<Enter>`, copy backtrace to a file and finally type `quit<ENter>exit<Enter>`.
 
 ```
 bash-4.3$ gdb -c core /app/libexec/webkit2gtk-4.0/WebKitWebProcess 
