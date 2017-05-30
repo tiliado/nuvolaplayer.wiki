@@ -185,7 +185,7 @@ These instructions are for the Deezer web app. You need to replace Deezer's iden
         $ sudo flatpak install gnome org.gnome.Sdk//3.24
         $ sudo flatpak install gnome org.gnome.Sdk.Debug//3.24
 
- 4. Create a temporary directory `tmpnuvola` in your home directory.
+ 4. Create a temporary directory `nuvolatmp` in your home directory.
 
         $ mkdir ~/nuvolatmp
 
