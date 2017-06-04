@@ -3,6 +3,7 @@ Info for Users
 
 * [Bug Reporting Guidelines](./Bug-Reporting-Guidelines): How to report bugs and issues.
 * [Unofficial builds and scripts](./Unofficial): Builds of Nuvola and web app scripts not provided by Nuvola Apps project.
+* [Graphics Drivers](./Graphics-Drivers): How to install nvidia graphics driver for flatpak.
 
 Info for Downstream
 -------------------
