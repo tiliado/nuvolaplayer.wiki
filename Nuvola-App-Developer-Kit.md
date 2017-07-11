@@ -92,5 +92,3 @@ Type
   * `nuvola -D` to run the Web app selector window
   * `nuvola -D -a APPDID` to run an app with the id `APPID`
   * `nuvola -D -A ~/projects/nuvola-apps -a APPDID` to run an app with the id `APPID` while setting the web app repository path to your working directory.
-
-Note: You can run also `nuvolaplayer3 ...` but this name is deprecated and is going to be removed in the next stable relese Nuvola Apps 4.0.
