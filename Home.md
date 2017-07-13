@@ -16,3 +16,4 @@ Info for Developers
 
 - [Nuvola App Developer Kit](./Nuvola-App-Developer-Kit): How to install and setup development environment to create new web app scripts.
 - [Nuvola Core Developer Kit](./Nuvola-Core-Developer-Kit): How to install and setup development environment to hack on Nuvola's core.
+- [Onboarding](./Onboarding)
