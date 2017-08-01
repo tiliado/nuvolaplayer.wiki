@@ -13,10 +13,10 @@ Stable or Master Branch
 
 * You should install the **stable branch** unless you are absolutely sure that you need new features from the master branch.
 * The master branch currently adds following stuff:
-  - Packages contain WebKitGTK with enabled **Media Source Extension (MSE)** for Flash-free playback.
-  - Packages contain a newer version of GStreamer, which is necessary for a proper MSE support in WebKitGTK.
-  - Packages contain GStreamer libav plugin and FFMPEG with the **H264 codec**, which is necessary for this format to be supported with MSE.
-  - Nuvola is built with `--webkittk-supports-mse` flag to enable MSE support.
+  - ~~Packages contain WebKitGTK with enabled **Media Source Extension (MSE)** for Flash-free playback.~~ Already in stable.
+  - ~~Packages contain a newer version of GStreamer, which is necessary for a proper MSE support in WebKitGTK.~~ Already in stable.
+  - ~~Packages contain GStreamer libav plugin and FFMPEG with the **H264 codec**, which is necessary for this format to be supported with MSE.~~ Already in stable.
+  - ~~Nuvola is built with `--webkittk-supports-mse` flag to enable MSE support.~~ Already in stable.
 
 Questions & Feedback
 --------------------
