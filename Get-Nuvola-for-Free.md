@@ -1,4 +1,4 @@
-There are several ways how to get Nuvola for free.
+There are several ways how to get Nuvola without paying.
 
 Get Involved
 ------------
