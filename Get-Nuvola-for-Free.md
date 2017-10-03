@@ -16,6 +16,8 @@ The source code of Nuvola is available for free but comes without any guarantees
 Use Third-Party Builds
 ----------------------
 
-  - **Arch Linux:** There are [several packages in AUR](https://aur.archlinux.org/packages/?O=0&K=nuvola). I have no idea whether they actually work.
+Third-party builds based on the open source code from Nuvola Apps project may lack some of [Nuvola features](https://tiliado.github.io/nuvolaplayer/documentation/4/explore.html) and can be considered as a demo version of the [genuine flatpak builds of Nuvola Apps](https://nuvola.tiliado.eu).
+ 
+  - **Arch Linux:** There are [several packages in AUR](https://aur.archlinux.org/packages/?O=0&K=nuvola).
   - **Fedora:** There are [a few packages in Fedora repository](https://apps.fedoraproject.org/packages/s/nuvola).
   - ...
