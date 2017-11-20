@@ -37,7 +37,7 @@ flatpak install gnome org.gnome.Sdk//3.24
 
 * Add Nuvola Flatpak repository: `flatpak remote-add --from nuvola https://dl.tiliado.eu/flatpak/nuvola.flatpakrepo`
 * Then install Nuvola ADK from the stable branch - `flatpak install nuvola eu.tiliado.NuvolaAdk//stable`
-* or from the stable branch -  `flatpak install nuvola eu.tiliado.NuvolaAdk//stable`
+* or from the master branch -  `flatpak install nuvola eu.tiliado.NuvolaAdk//master`
 
 Running and set-up
 ------------------
