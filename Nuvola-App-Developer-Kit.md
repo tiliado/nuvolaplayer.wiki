@@ -80,7 +80,9 @@ $ . ~/.bashrc
 
 ### Running Nuvola SDK
 
-```
+I recommend going through [Service Integration Tutorial](https://tiliado.github.io/nuvolaplayer/development/apps/tutorial.html), which provides information on how to use Nuvola SDK and to create web app scripts.
+
+``` 
 $ nuvolasdk --help
 ```
 
