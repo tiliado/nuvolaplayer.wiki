@@ -20,10 +20,6 @@ Instalation
 
 ````
 flatpak remote-add --from gnome https://sdk.gnome.org/gnome.flatpakrepo
-# For stable branch of Nuvola CDK
-flatpak install gnome org.gnome.Platform//3.22
-flatpak install gnome org.gnome.Sdk//3.22
-# For master branch of Nuvola CDK
 flatpak install gnome org.gnome.Platform//3.24
 flatpak install gnome org.gnome.Sdk//3.24
 ````
