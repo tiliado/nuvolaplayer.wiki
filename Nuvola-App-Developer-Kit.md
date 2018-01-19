@@ -8,11 +8,25 @@ The Nuvola ADK
 * is easy to install;
 * and is mostly isolated from your system.
 
+Changelog
+---------
+
+In case you come here again later, this will help you to find out what has changed since then.
+
+* January 19th, 2018: 
+  - Nuvola uses GNOME Platform 3.26.
+  - The *master* branch of ADK contains [ValaCEF](https://github.com/tiliado/valacef) and Nuvola with an experimental Chromium-based engine.
+  - The *master* branch of ADK includes [JavaScript Standard Code Style](https://standardjs.com/) checker (a command `standard`).
+  - The WebKitGTK-based engine in the *master* branch of ADK no longer supports MSE.
+
 Stable or Master Branch
 -----------------------
 
 * You should install the **stable branch** unless you are absolutely sure that you need new features from the master branch.
 * The master branch currently adds following stuff:
+  - An experimental Chromium-based engine supporting MSE, Flash & Widevine plugins.
+  - The WebKitGTK-based engine no longer supports MSE.
+  - [JavaScript Standard Code Style](https://standardjs.com/) checker (a command `standard`).
   - ~~Packages contain WebKitGTK with enabled **Media Source Extension (MSE)** for Flash-free playback.~~ Already in stable.
   - ~~Packages contain a newer version of GStreamer, which is necessary for a proper MSE support in WebKitGTK.~~ Already in stable.
   - ~~Packages contain GStreamer libav plugin and FFMPEG with the **H264 codec**, which is necessary for this format to be supported with MSE.~~ Already in stable.
@@ -31,13 +45,13 @@ Installation
 
 ````
 flatpak remote-add --from gnome https://sdk.gnome.org/gnome.flatpakrepo
-flatpak install gnome org.gnome.Platform//3.24
-flatpak install gnome org.gnome.Sdk//3.24
+flatpak install gnome org.gnome.Platform//3.26
+flatpak install gnome org.gnome.Sdk//3.26
 ````
 
 * Add Nuvola Flatpak repository: `flatpak remote-add --from nuvola https://dl.tiliado.eu/flatpak/nuvola.flatpakrepo`
 * Then install Nuvola ADK from the stable branch - `flatpak install nuvola eu.tiliado.NuvolaAdk//stable`
-* or from the master branch -  `flatpak install nuvola eu.tiliado.NuvolaAdk//master`
+* or from the master branch - `flatpak install nuvola eu.tiliado.NuvolaAdk//master`
 
 Running and set-up
 ------------------
@@ -57,14 +71,15 @@ echo "Hello :-)" > hello.txt
 It is convenient to set following aliases (e.g. in `~/.bash_aliases`):
 
 ```
-alias nuvolaadk="flatpak run -d --persist= --filesystem=~/projects/nuvola-apps eu.tiliado.NuvolaAdk"
-alias nuvolaadk-sh="flatpak run --command=bash -d --persist= --filesystem=~/projects/nuvola-apps eu.tiliado.NuvolaAdk"
+alias nuvolaadk="flatpak run --command=bash -d --persist= --filesystem=~/projects/nuvola-apps eu.tiliado.NuvolaAdk"
+alias nuvolaadk-terminal="flatpak run -d --persist= --filesystem=~/projects/nuvola-apps eu.tiliado.NuvolaAdk"
+
 ```
 
 In a new shell (or after `source ~/.bash_aliases`), you can type
 
-  * `nuvolaadk` to launch LxTerminal inside Nuvola ADK environment,
-  * or `nuvolaadk-sh` to launch Bash from Nuvola ADK environment but in the current terminal emulator.
+  * `nuvolaadk` to launch Bash from Nuvola ADK environment but in the current terminal emulator,
+  * or `nuvolaadk-terminal` to launch LxTerminal inside Nuvola ADK environment.
 
 It might be helpful to configure Bash in the ADK:
 
@@ -94,3 +109,4 @@ Type
   * `nuvola -D` to run the Web app selector window
   * `nuvola -D -a APPDID` to run an app with the id `APPID`
   * `nuvola -D -A ~/projects/nuvola-apps -a APPDID` to run an app with the id `APPID` while setting the web app repository path to your working directory.
+  * Use `export NUVOLA_USE_CEF=true` if you wish set the Chromium engine as the default (the *master* ADK branch only).
