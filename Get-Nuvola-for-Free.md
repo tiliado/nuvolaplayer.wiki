@@ -12,12 +12,3 @@ Build Nuvola From Source
 ------------------------
 
 The source code of Nuvola is available for free but comes without any guarantees. See [README.md](https://github.com/tiliado/nuvolaruntime/blob/master/README.md) for build instructions.
-
-Use Third-Party Builds
-----------------------
-
-Third-party builds based on the open source code from Nuvola Apps project may lack some of [Nuvola features](https://tiliado.github.io/nuvolaplayer/documentation/4/explore.html) and can be considered as a demo version of the [genuine flatpak builds of Nuvola Apps](https://nuvola.tiliado.eu).
- 
-  - **Arch Linux:** There are [several packages in AUR](https://aur.archlinux.org/packages/?O=0&K=nuvola).
-  - **Fedora:** There are [a few packages in Fedora repository](https://apps.fedoraproject.org/packages/s/nuvola).
-  - ...
