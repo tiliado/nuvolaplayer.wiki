@@ -13,6 +13,11 @@ Changelog
 
 In case you come here again later, this will help you to find out what has changed since then.
 
+* February 11th, 2018:
+  - A `nuvolaruntime` command is now used to load a web app script from the current directory. Prevously, `nuvola -a ...` was used to load scripts.
+  - Both *stable* and *master* branches of ADK contain [ValaCEF](https://github.com/tiliado/valacef) and Nuvola with an experimental Chromium-based engine.
+  - Both *stable* and *master* branches of ADK include [JavaScript Standard Code Style](https://standardjs.com/) checker (a command `standard`).
+  - The WebKitGTK-based engine in both *stable* and *master* branches of ADK no longer supports MSE.
 * January 19th, 2018: 
   - Nuvola uses GNOME Platform 3.26.
   - The *master* branch of ADK contains [ValaCEF](https://github.com/tiliado/valacef) and Nuvola with an experimental Chromium-based engine.
