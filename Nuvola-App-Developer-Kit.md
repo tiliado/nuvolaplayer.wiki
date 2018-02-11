@@ -24,9 +24,9 @@ Stable or Master Branch
 
 * You should install the **stable branch** unless you are absolutely sure that you need new features from the master branch.
 * The master branch currently adds following stuff:
-  - An experimental Chromium-based engine supporting MSE, Flash & Widevine plugins.
-  - The WebKitGTK-based engine no longer supports MSE.
-  - [JavaScript Standard Code Style](https://standardjs.com/) checker (a command `standard`).
+  - ~~An experimental Chromium-based engine supporting MSE, Flash & Widevine plugins.~~ In stable since 2018-02-11.
+  - ~~The WebKitGTK-based engine no longer supports MSE.~~ In stable since 2018-02-11.
+  - ~~[JavaScript Standard Code Style](https://standardjs.com/) checker (a command `standard`).~~ In stable since 2018-02-11.
   - ~~Packages contain WebKitGTK with enabled **Media Source Extension (MSE)** for Flash-free playback.~~ Already in stable.
   - ~~Packages contain a newer version of GStreamer, which is necessary for a proper MSE support in WebKitGTK.~~ Already in stable.
   - ~~Packages contain GStreamer libav plugin and FFMPEG with the **H264 codec**, which is necessary for this format to be supported with MSE.~~ Already in stable.
@@ -106,7 +106,6 @@ Running Nuvola Apps
 
 Type
 
-  * `nuvola -D` to run the Web app selector window
-  * `nuvola -D -a APPDID` to run an app with the id `APPID`
-  * `nuvola -D -A ~/projects/nuvola-apps -a APPDID` to run an app with the id `APPID` while setting the web app repository path to your working directory.
-  * Use `export NUVOLA_USE_CEF=true` if you wish set the Chromium engine as the default (the *master* ADK branch only).
+  * `nuvolaruntime -D` to run a web app script from the current directory.
+  * `nuvolaruntime -D -a ~/projects/nuvola-apps/MY-APP` to run an app with from the `~/projects/nuvola-apps/MY-APP` directory.
+  * Use `export NUVOLA_USE_CEF=true` if you wish to set the Chromium engine as the default.
