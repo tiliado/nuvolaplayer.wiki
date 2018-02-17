@@ -42,9 +42,9 @@ All bug reports should contain following basic information. You have to be famil
 
 ### Your Nuvola Version
 
-Specify precise version of Nuvola Apps Runtime, e.g. "Nuvola Apps 4.9.149".
+Specify precise version of Nuvola Apps Runtime, e.g. "Nuvola Apps 4.9.149", and the script you use, e.g. "Google Play Music 5.0".
    - You can find this information in the About dialog (Menu → About).
-   - You can use a command `flatpak run eu.tiliado.Nuvola --version` to obtain this information.
+   - You can use a command `flatpak run eu.tiliado.NuvolaAppXXX --version` to obtain this information. Replace `NuvolaAppXXX` with the real application id, e.g. `NuvolaAppDeezer`. If you don't know the app id, type `NuvolaApp` and then the Tab key twice to list available options.
 
 ### Steps to Reproduce the Issue
 
