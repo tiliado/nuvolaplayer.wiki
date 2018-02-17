@@ -1,14 +1,11 @@
 _Bug reporting is **a dialog between an user** who experiences an issue with Nuvola Apps **and the developer** who tries to identify the cause of the issue in order to fix it._
 
+Before Reporting New Issue
+--------------------------
 
-Check for duplicates
---------------------
-
-Before reporting a new bug:
-
-* Visit Nuvola Player's profile at [Google+](https://plus.google.com/b/110794636546911932554/110794636546911932554/posts), [Facebook](https://www.facebook.com/nuvolaplayer) or [Twitter](https://twitter.com/NuvolaPlayer) to check out recent announcements. Some of them might be related to your issue.
-* Take a look at [Nuvola Player Documentation](http://tiliado.github.io/nuvolaplayer/documentation/) and [a list of known issues](https://github.com/tiliado/nuvolaplayer/wiki/Known-Issues).
-* Browse [a list of currently opened issues](https://github.com/tiliado/nuvolaplayer/issues).
+* **Use genuine builds:** Nuvola Apps team has limited resources and provides support only to users of [the genuine flatpak builds of Nuvola](https://nuvola.tiliado.eu). If you use a third-party build, contact your distributor to get help.
+* **Use the latest release:** Run `flatpak update --system; flatpak update --user` to make sure all your Nuvola packages are up-to-date.
+* **Check for duplicates:** Please take a look at [a list of recently updated issues](https://github.com/tiliado/nuvolaruntime/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc). 
 
 How to report a bug
 -------------------
