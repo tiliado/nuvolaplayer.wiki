@@ -13,14 +13,14 @@ How to report a bug
 1. Register [a GitHub account](https://github.com/join) unless you already have one.
 2. [Create a new issue in the Nuvola Apps Runtime issue tracker](https://github.com/tiliado/nuvolaruntime/issues/new).
 3. Choose a short, but descriptive title (one or two sentences):
-  - Bad: "Dialog crashes." What dialog? When is it happening?
-  - Good: "Nuvola crashes when Preferences dialog is opened."
-  - Bad: "Rdio doesn't work." What exactly doesn't work? What was your expectation?
-  - Good: "Radio does not respond to toolbar actions (play/pause)"
-  - Bad: "Media keys support" What's wrong with the media keys support?
-  - Good: "Nuvola doesn't respond to media keys when Google Chrome is running"
-  - Bad: "It doesn't work" Honestly, are you kidding me?
-  - Good: "Nuvola doesn't launch after upgrade to version 1.2.3"
+   - Bad: "Dialog crashes." What dialog? When is it happening?
+   - Good: "Nuvola crashes when Preferences dialog is opened."
+   - Bad: "Rdio doesn't work." What exactly doesn't work? What was your expectation?
+   - Good: "Radio does not respond to toolbar actions (play/pause)"
+   - Bad: "Media keys support" What's wrong with the media keys support?
+   - Good: "Nuvola doesn't respond to media keys when Google Chrome is running"
+   - Bad: "It doesn't work" Honestly, are you kidding me?
+   - Good: "Nuvola doesn't launch after upgrade to version 1.2.3"
 4. Add basic information about your system, Nuvola version and logs (see bellow).
 5. Respond to additional questions from the developer. Your bug report might be closed otherwise.
 
