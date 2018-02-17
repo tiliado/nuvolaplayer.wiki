@@ -11,17 +11,17 @@ How to report a bug
 -------------------
 
 1. Register [a GitHub account](https://github.com/join) unless you already have one.
-2. [Create a new issue in the Nuvola Player issue tracker](https://github.com/tiliado/nuvolaplayer/issues/new).
+2. [Create a new issue in the Nuvola Apps Runtime issue tracker](https://github.com/tiliado/nuvolaruntime/issues/new).
 3. Choose a short, but descriptive title (one or two sentences):
   - Bad: "Dialog crashes." What dialog? When is it happening?
-  - Good: "Nuvola Player crashes when Preferences dialog is opened."
+  - Good: "Nuvola crashes when Preferences dialog is opened."
   - Bad: "Rdio doesn't work." What exactly doesn't work? What was your expectation?
   - Good: "Radio does not respond to toolbar actions (play/pause)"
   - Bad: "Media keys support" What's wrong with the media keys support?
-  - Good: "Nuvola Player doesn't respond to media keys when Google Chrome is running"
+  - Good: "Nuvola doesn't respond to media keys when Google Chrome is running"
   - Bad: "It doesn't work" Honestly, are you kidding me?
-  - Good: "Nuvola Player doesn't launch after upgrade to version 1.2.3"
-4. Add basic information about your system, Nuvola Player version and logs (see bellow).
+  - Good: "Nuvola doesn't launch after upgrade to version 1.2.3"
+4. Add basic information about your system, Nuvola version and logs (see bellow).
 5. Respond to additional questions from the developer. Your bug report might be closed otherwise.
 
 Basic Information
@@ -35,21 +35,16 @@ All bug reports should contain following basic information. You have to be famil
 
 1. Your Linux distribution and its version, e.g. "Ubuntu 14.04".
    - You can use commands `lsb_release -a` or `cat /etc/issue /etc/*release` to obtain this information.
-   - *Note that not all Linux distributions are officially supported by the Nuvola Player team. Status of current support is limited by [project funding](https://tiliado.eu/nuvolaplayer/funding/).*
 2. Architecture of your system, e.g. "i686", "x86_64".
    - You can use a command `uname -m` to obtain this information.
 3. Desktop environment you use.
    - e.g. Unity (default in Ubuntu), GNOME (default in Fedora or Ubuntu GNOME), XFCE (default in Xubuntu), KDE (default in Kubuntu), Pantheon (default in elementaryOS), ...
-   - *Note that not all desktop environments are officially supported by the Nuvola Player team. Status of current support is limited by [project funding](https://tiliado.eu/nuvolaplayer/funding/).*
 
-### Your Nuvola Player Instance
+### Your Nuvola Version
 
-1. Specify precise version of Nuvola Player, e.g. "Nuvola Player 3 3.0.0+201504291825.56d3dbd".
+Specify precise version of Nuvola Apps Runtime, e.g. "Nuvola Apps 4.9.149".
    - You can find this information in the About dialog (Menu → About).
-   - You can use a command `flatpak run eu.tiliado.Nuvola --version` (for flatpak builds) or `nuvolaplayer3 --version` (for other builds) to obtain this information.
-2. Provide information about origin of your Nuvola Player instance, i.e. where did you install it from.
-   - E.g. Ubuntu/Debian/Fedora repository at Tiliado.eu (stable or development?), Arch Linux AUR build (provide link), custom build from source code (provide build options you have used)
-   - *Note that support for unofficial builds (those not coming from Ubuntu/Debian/Fedora repository at Tiliado.eu) might be limited.*
+   - You can use a command `flatpak run eu.tiliado.Nuvola --version` to obtain this information.
 
 ### Steps to Reproduce the Issue
 
@@ -61,21 +56,20 @@ Precisely describe
 
 ### Debugging Output
 
-
-1. Flatpak buids:
+1. Start Nuvola with enabled logging:
      -  Run `flatpak run eu.tiliado.Nuvola --debug` in the first terminal window.
      -  Then run `flatpak run  eu.tiliado.NuvolaAppXXX --debug` in the second terminal window.
      - Replace `NuvolaAppXXX` with the real application id, e.g. `NuvolaAppDeezer`. If you don't know the app id, type `NuvolaApp` and then the Tab key twice to list available options.
 
-    Other builds:
-      - Run command `nuvolaplayer3 --debug` in terminal.
-2. If there is a line "Nuvola Player 3 instance is already running and will be activated", close all Nuvola Player instances and return to the step 1.
+2. If there is a line "Nuvola Apps instance is already running and will be activated", close all Nuvola Apps instances and return to the step 1.
 3. Perform all steps that leads to your issue.
-4. Quit Nuvola Player.
-5. Copy the complete output from terminal, save it as a text file (*.txt) and attach it to the bug report.
+4. Quit Nuvola.
+5. Copy the complete output from terminal, save it as a text file (*.txt) and attach it to the bug report. Don't use pastebin services as the logs there may disappear anytime.
 
 Extra information
 -----------------
+
+Please provide this information only if you are asked to do so.
 
 ### WebKitGtk MiniBrowser
 
