@@ -1,14 +1,5 @@
-_Bug reporting is **a dialog between an user** who experiences an issue with Nuvola Player **and the developer** who tries to identify the cause of the issue in order to fix it._
+_Bug reporting is **a dialog between an user** who experiences an issue with Nuvola Apps **and the developer** who tries to identify the cause of the issue in order to fix it._
 
-Free or Paid Support
---------------------
-
-You are eligible for support free of charge if
-* you use **cross-distribution flatpak builds** of [Nuvola Apps 4.x Rolling Releases](https://tiliado.github.io/nuvolaplayer/documentation/4.html) from [Nuvola Apps Repository Index](https://nuvola.tiliado.eu/),
-* you use **Debian/Ubuntu/Fedora packages** of [Nuvola Player 3.0 Legacy Releases](https://tiliado.github.io/nuvolaplayer/documentation/3.0.html) from [Tiliado Repository](https://tiliado.eu/nuvolaplayer/repository/),
-* or you are **a downstream developer or a package maintainer** following [Downstream-Guidelines](https://github.com/tiliado/nuvolaplayer/wiki/Downstream-Guidelines).
-
-If you use **a third-party build**, your distributor is supposed to provide you with support because Nuvola project does not have enough human and financial resources to support these builds. If they cannot tackle your issue on their own, they should create a bug report and invite you to the discussion if it could be helpful. Alternatively, the Nuvola Apps core developer, Jiri Janousek, offers pre-paid support contracts (generally $60 USD for the first hour, including a setup fee, and $40/hour afterwards). [Click here to send a quote](mailto:support@tiliado.eu). 
 
 Check for duplicates
 --------------------
