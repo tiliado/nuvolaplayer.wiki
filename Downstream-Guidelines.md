@@ -11,6 +11,8 @@ Nuvola Apps 4.x
 ---------------
 
   * If you bump into an issue, make sure it is reproducible with the latest commit of [the tiliado/nuvolaplayer master branch](https://github.com/tiliado/nuvolaplayer) as well as with [the tiliado/diorite master branch](https://github.com/tiliado/diorite).
+  * If you patch Nuvola/Diorite/Valacef source code, add or remove files, you are supposed to attach a tar.xz archive containing all the changes and reasons for them.
+  * Always mention your build flags for Nuvola/Diorite/Valacef.
 
 Nuvola Player 3.0.x & Nuvola Apps 3.1.x
 ---------------------------------------
