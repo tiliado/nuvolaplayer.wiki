@@ -2,7 +2,6 @@ For Users
 --------------
 
 * [Bug Reporting Guidelines](./Bug-Reporting-Guidelines)
-* [Unofficial builds and scripts](./Unofficial)
 * [Graphics Drivers](./Graphics-Drivers)
 * [GTK Themes](./GTK-Themes)
 
