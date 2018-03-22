@@ -3,6 +3,8 @@ Theming Nuvola Apps
 
 Nuvola Apps are distributed as Flatpak packages, which cannot directly use the system theme. This happens because flatpaks do not have the ability to use data files or libraries in `/usr` (where system themes are typically located). The solution to this was to package themes as Flatpaks, as relying upon the host to have the correct version for every flatpak defeats the portability benefits it provides. The theming system requires Flatpak 0.8.4+.
 
+See also: [Nuvola Adds Detection of Headphones and Changes Approach to GTK Theming](https://medium.com/nuvola-news/draft-nuvola-adds-detection-of-headphones-and-changes-approach-to-gtk-theming-274cab6772fe)
+
 Installing themes
 -----------------
 
