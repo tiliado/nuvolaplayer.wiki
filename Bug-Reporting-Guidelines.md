@@ -64,7 +64,7 @@ Precisely describe
 2. If there is a line "Nuvola Apps instance is already running and will be activated", close all Nuvola Apps instances and return to the step 1.
 3. Perform all steps that leads to your issue.
 4. Quit Nuvola.
-5. Copy the complete output from terminal, save it as a text file (*.txt) and attach it to the bug report.
+5. Copy the complete output from terminal, save it as a text file (*.txt) and attach it to the bug report. ![github_attach](https://user-images.githubusercontent.com/853706/37459547-bba911c0-2848-11e8-80b6-5743cbda90c1.png)
    - Never trim the logs or you will be asked to provide new complete logs.
    - Don't use "pastebin" services as the logs there may disappear anytime.
    - Don't attach screenshots of the terminal output. Use text files.
