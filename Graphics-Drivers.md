@@ -1,17 +1,27 @@
 NVidia Proprietary Drivers
 --------------------------
 
-Flatpak supports many but not all versions of nvidia driver. The key is to have matching versions on your system as well as corresponding nvidia flatpak runtime.
+### Changes
 
- 1. Find out the name of **GNOME Stable Runtimes remote**. It is printed in the first column (`gnome` in the example bellow).
+  * **May 19th, 2018:** The instructions were updated to reflect the fact that new Nvidia drivers are now uploaded to Flathub repository instead of GNOME repository, which is no longer updated. If you followed the old instructions, add Flathub repository to get new Nvidia drivers in the future.
+
+### Instructions
+
+Flatpak supports many but sometimes not all versions of Nvidia driver. The key is to have matching versions on your system as well as corresponding Nvidia flatpak runtime.
+
+ 1. Find out the name of **Flathub remote**. It is printed in the first column (`flathub` in the example below).
     
-        $ flatpak remote-list --show-details | grep gnome
-        gnome  Gnome Stable Runtimes http://sdk.gnome.org/repo/ 1 system
+        $ flatpak remote-list --show-details | grep flathub
+        flathub	Flathub	https://dl.flathub.org/repo/	1	system
+
+    If there is no Flathub remote, add it:
+
+        $ flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 
  2. Then list available **Platform.GL.nvidia runtimes**:
     
  
-        $ flatpak remote-ls gnome | grep nvidia
+        $ flatpak remote-ls flathub | grep nvidia
         org.freedesktop.Platform.GL.nvidia-304-134
         org.freedesktop.Platform.GL.nvidia-304-135
         org.freedesktop.Platform.GL.nvidia-340-101
@@ -24,15 +34,15 @@ Flatpak supports many but not all versions of nvidia driver. The key is to have 
         org.freedesktop.Platform.GL.nvidia-381-09 
         org.freedesktop.Platform.GL.nvidia-381-22
 
- 3. Find out the version of nvidia driver on your system. It's `381.22` in the example bellow and the corresponding nvidia flatpak runtime is `...GL.nvidia-381-22` (a dot replaced with a dash).
+ 3. Find out the version of Nvidia driver on your system. It's `381.22` in the example below and the corresponding Nvidia flatpak runtime is `...GL.nvidia-381-22` (a dot replaced with a dash).
     
         $ cat /sys/module/nvidia/version
         381.22
 
- 4. Now let's make sure that the version on your system matches the version of the nvidia driver flatpak runtime.
-      - If there is a nvidia flatpak runtime that matches the version of your system nvidia driver, install it:
+ 4. Now let's make sure that the version on your system matches the version of the Nvidia driver flatpak runtime.
+      - If there is a Nvidia flatpak runtime that matches the version of your system Nvidia driver, install it:
             
-            $ flatpak install gnome org.freedesktop.Platform.GL.nvidia-381-22
+            $ flatpak install flathub org.freedesktop.Platform.GL.nvidia-381-22
 
-      - If the version of your system nvidia driver is higher than any of the available nvidia flatpak runtimes, [ask flatpak developers to create a runtime for the new nvidia driver](https://github.com/flatpak/flatpak/issues/new).
+      - If the version of your system Nvidia driver is higher than any of the available Nvidia flatpak runtimes, [ask flatpak developers to create a runtime for the new Nvidia driver](https://github.com/flatpak/flatpak/issues/new).
       - Otherwise, please upgrade the driver on your system to the latest version that is supported by flatpak (`381.22` in the example above) and install the corresponding flatpak runtime (see the first bullet point above).
