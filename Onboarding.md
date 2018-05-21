@@ -7,6 +7,17 @@ Tasks
 * Make the first release and publish flatpak builds.
 * Announce the new script.
 
+Choices
+-------
+
+You can decide on the level of cooperation:
+
+1. You can use it for your own purposes. There are no requirements from my side.
+2. You can have it published in the **master (devel/unstable) branch** of the Nuvola Apps flatpak repository. For that, your script has to comply with a few guidelines and be maintained under the Tiliado organization, but you will still have direct commit access to the GitHub repo. Scripts from the devel repo are not announced to the public though. You'll be invited to the Tiliado organization on GitHub and receive a Tiliado developer account on Tiliado.eu so that you can use all Nuvola flatpaks without paying.
+3. You can have it published in the **stable branch** of the Nuvola Apps flatpak repository and later maybe in Ubuntu's snap store. For that, your script must be kept up-to-date with Nuvola guidelines and features.
+
+What's your choice?
+
 Texts
 -----
 
