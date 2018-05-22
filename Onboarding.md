@@ -33,3 +33,5 @@ Hello XXX. Thanks for your work and interest in becoming a member of Nuvola Apps
 
 - I recommend going through [Service Integration Tutorial](https://tiliado.github.io/nuvolaplayer/development/apps/tutorial.html), which provides information on how to use Nuvola SDK and to create web app scripts.
 - Look at [Media Player Integration](https://tiliado.github.io/nuvolaplayer/development/apps/mediaplayer.html) and consider adding relevant missing functionality, e.g. [track rating](https://tiliado.github.io/nuvolaplayer/development/apps/mediaplayer.html#track-rating), [progress bar](https://tiliado.github.io/nuvolaplayer/development/apps/mediaplayer.html#progress-bar) and [volume management](https://tiliado.github.io/nuvolaplayer/development/apps/mediaplayer.html#volume-management) integration.
+
+- [ ] Could you look at the ticket [#424](https://github.com/tiliado/nuvolaruntime/issues/424#issuecomment-387745556) whether some points apply to your script?
