@@ -102,15 +102,14 @@ $ . ~/.bashrc
 
 I recommend going through [Service Integration Tutorial](https://tiliado.github.io/nuvolaplayer/development/apps/tutorial.html), which provides information on how to use Nuvola SDK and to create web app scripts.
 
-``` 
-$ nuvolasdk --help
-```
+  * Enter the the Nuvola ADK environment first, e.g. with the `nuvolaadk` alias.
+  * Type `nuvolasdk --help` to see available commands.
+  * Then use `nuvolasdk` as you need.
 
 Running Nuvola Apps
 -------------------
 
-Type
-
-  * `nuvolaruntime -D` to run a web app script from the current directory.
-  * `nuvolaruntime -D -a ~/projects/nuvola-apps/MY-APP` to run an app with from the `~/projects/nuvola-apps/MY-APP` directory.
+  * Enter the the Nuvola ADK environment first, e.g. with the `nuvolaadk` alias.
+  * Type `nuvolaruntime -D` to run a web app script from the current directory.
+  * Type `nuvolaruntime -D -a ~/projects/nuvola-apps/MY-APP` to run an app with from the `~/projects/nuvola-apps/MY-APP` directory.
   * Use `export NUVOLA_USE_CEF=true` if you wish to set the Chromium engine as the default.
