@@ -21,6 +21,13 @@ Applying themes
 
 You can change GTK+ theme in the Preferences dialog:
 
+Nuvola >= 4.11.58:
+
+![click_appearance](https://user-images.githubusercontent.com/853706/42710990-9c090aee-86e6-11e8-98ac-b208050e4ec2.png)
+![change_gtk_theme](https://user-images.githubusercontent.com/853706/42710989-9be66278-86e6-11e8-93de-9eb54f862eaf.png)
+
+Nuvola < 4.11.58:
+
 ![GTK+ theme selector](https://user-images.githubusercontent.com/853706/37257823-7753805a-256e-11e8-86ff-b5fba7ed82a1.png)
 
 Icon themes
