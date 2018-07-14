@@ -23,8 +23,9 @@ You can change GTK+ theme in the Preferences dialog:
 
 Nuvola >= 4.11.58:
 
-![click_appearance](https://user-images.githubusercontent.com/853706/42710990-9c090aee-86e6-11e8-98ac-b208050e4ec2.png)
-![change_gtk_theme](https://user-images.githubusercontent.com/853706/42710989-9be66278-86e6-11e8-93de-9eb54f862eaf.png)
+![click_appearance](https://user-images.githubusercontent.com/853706/42724090-5f1ea07c-876c-11e8-93a0-366512b99633.png)
+![change_theme](https://user-images.githubusercontent.com/853706/42724089-5f052ee4-876c-11e8-93ab-5456789f0364.png)
+
 
 Nuvola < 4.11.58:
 
