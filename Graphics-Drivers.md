@@ -7,7 +7,12 @@ If your system happens to have **a recent release of Flatpak and GNOME Software*
 
 ### Changes
 
+  * **July 23rd, 2018:** Added a note about the issue with Nvidia 396.24.02.
   * **May 19th, 2018:** The instructions were updated to reflect the fact that new Nvidia drivers are now uploaded to Flathub repository instead of GNOME repository, which is no longer updated. If you followed the old instructions, add Flathub repository to get new Nvidia drivers in the future.
+
+### Issues
+
+  * **Nvidia 396.24.02**: This version seems to be a beta release with the final release being called just "396.24". If you are stuck with Nvidia 396.24.02, please participate in the discussion at the [Flatpak issue #1786](https://github.com/flatpak/flatpak/issues/1786). The issue is unlikely to be solved without your cooperation. See also [Nuvola issue #443](https://github.com/tiliado/nuvolaruntime/issues/443).
 
 ### Instructions
 
