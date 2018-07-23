@@ -12,7 +12,7 @@ If your system happens to have **a recent release of Flatpak and GNOME Software*
 
 ### Issues
 
-  * **Nvidia 396.24.02**: This version seems to be a beta release with the final release being called just "396.24". If you are stuck with Nvidia 396.24.02, please participate in the discussion at the [Flatpak issue #1786](https://github.com/flatpak/flatpak/issues/1786). The issue is unlikely to be solved without your cooperation. See also [Nuvola issue #443](https://github.com/tiliado/nuvolaruntime/issues/443).
+  * **Nvidia 396.24.02**: This version seems to be a beta release with the final release being called just "396.24". If you are stuck with Nvidia 396.24.02, please participate in the discussion at the [Flatpak issue #1786](https://github.com/flatpak/flatpak/issues/1786). The issue is unlikely to be solved without your cooperation. See also [Nuvola issue #443](https://github.com/tiliado/nuvolaruntime/issues/443) for a workaround.
 
 ### Instructions
 
