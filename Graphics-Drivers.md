@@ -7,6 +7,7 @@ If your system happens to have **a recent release of Flatpak and GNOME Software*
 
 ### Changes
 
+  * **August 21st, 2018:** Added a note not to install 32bit driver (`Platform.GL32.nvidia`).
   * **July 23rd, 2018:** Added a note about the issue with Nvidia 396.24.02.
   * **May 19th, 2018:** The instructions were updated to reflect the fact that new Nvidia drivers are now uploaded to Flathub repository instead of GNOME repository, which is no longer updated. If you followed the old instructions, add Flathub repository to get new Nvidia drivers in the future.
 
@@ -29,7 +30,7 @@ The key is to have matching versions on your system as well as corresponding Nvi
 
  2. Then list available **Platform.GL.nvidia runtimes**:
     
-        $ flatpak remote-ls flathub | grep nvidia
+        $ flatpak remote-ls flathub | grep Platform.GL.nvidia
         org.freedesktop.Platform.GL.nvidia-304-134
         org.freedesktop.Platform.GL.nvidia-304-135
         org.freedesktop.Platform.GL.nvidia-340-101
@@ -42,7 +43,7 @@ The key is to have matching versions on your system as well as corresponding Nvi
         org.freedesktop.Platform.GL.nvidia-381-09 
         org.freedesktop.Platform.GL.nvidia-381-22
 
- 3. Find out the **version of Nvidia driver on your system**. It's `381.22` in the example below and the corresponding Nvidia flatpak runtime is `...GL.nvidia-381-22` (a dot replaced with a dash).
+ 3. Find out the **version of Nvidia driver on your system**. It's `381.22` in the example below and the corresponding Nvidia flatpak runtime is `...GL.nvidia-381-22` (a dot replaced with a dash). *Note: There might also be `...GL32.nvidia-381-22` but  don't intstall that, it's for 32bit system.*
     
         $ cat /sys/module/nvidia/version
         381.22
