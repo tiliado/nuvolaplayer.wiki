@@ -17,6 +17,7 @@ Changelog
 
 In case you come here again later, this will help you to find out what has changed since then.
 
+* **September 15th, 2018:** Flatpak packaging of Nuvola CDK has changed. You may need to update your Bash aliases.
 * January 19th, 2018: 
   - Nuvola uses GNOME Platform 3.26.
   - The *master* branch of CDK contains dependencies to build [ValaCEF](https://github.com/tiliado/valacef).
@@ -61,14 +62,14 @@ git clone git@github.com:tiliado/nuvolasdk.git nuvolasdk
 It is convenient to set following aliases (e.g. in `~/.bash_aliases`): 
 
 ```
-alias nuvolacdk="flatpak run --command=bash -d --persist= --filesystem=~/projects --filesystem=~/.local/share/icons/hicolor eu.tiliado.NuvolaCdk"
-alias nuvolacdk-terminal="flatpak run -d --persist= --filesystem=~/projects --filesystem=~/.local/share/icons/hicolor eu.tiliado.NuvolaCdk"
+alias nuvola-cdk="flatpak run -d --filesystem=~/projects eu.tiliado.NuvolaCdk"
+alias nuvola-cdk-terminal="flatpak run -d --command=lxterminal --filesystem=~/projects eu.tiliado.NuvolaCdk"
 ```
 
 In a new shell (or after `source ~/.bash_aliases`), you can type
 
-  * `nuvolacdk` to launch Bash from Nuvola CDK environment but in the current terminal emulator,
-  * or `nuvolacdk-terminal` to launch LxTerminal inside Nuvola CDK environment.
+  * `nuvola-cdk` to launch Bash from Nuvola CDK environment but in the current terminal emulator,
+  * or `nuvola-cdk-terminal` to launch LxTerminal inside Nuvola CDK environment.
 
 It might be helpful to configure Bash in the CDK:
 
@@ -84,7 +85,7 @@ $ . ~/.bashrc
 
 ### Steps to build Diorite
 
-Build Diorite library inside the Nuvola CDK environment (`nuvolacdk`):
+Build Diorite library inside the Nuvola CDK environment (`nuvola-cdk`):
 
 ```
 cd ~/projects/diorite
@@ -104,9 +105,7 @@ $ . ~/.bashrc
 
 ### Steps to build ValaCEF
 
-This applies only to the *master* branch of CDK.
-
-Build ValaCEF library inside the Nuvola CDK environment (`nuvolacdk`):
+Build ValaCEF library inside the Nuvola CDK environment (`nuvola-cdk`):
 
 ```
 cd ~/projects/valacef
