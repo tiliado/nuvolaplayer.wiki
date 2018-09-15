@@ -119,14 +119,13 @@ $ . ~/.bashrc
 
 ### Steps to build Nuvola
 
-Make sure `DIORITE_PATH` and `VALACEF_PATH` (for the *master* CDK branch) is set in `~/.bashrc`. Then build Nuvola in a new Nuvola CDK shell (not in that of Diorite library).
+Make sure `DIORITE_PATH` and `VALACEF_PATH` is set in `~/.bashrc`. Then build Nuvola in a new Nuvola CDK shell (not in that of Diorite library).
 ```
 cd ~/projects/nuvola
 . setup_nuvolacdk.sh
 rebuild
-run
-run -a test
-run -A ~/project/my-nuvola-apps -a myapp_id
+run-service
+run-app ~/project/my-nuvola-apps/my-app-1
 ...
 ```
 
