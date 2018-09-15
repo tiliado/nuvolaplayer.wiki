@@ -17,8 +17,10 @@ Changelog
 
 In case you come here again later, this will help you to find out what has changed since then.
 
-* **September 15th, 2018:** Flatpak packaging of Nuvola CDK has changed. You may need to update your Bash aliases.
-* January 19th, 2018: 
+* **September 15th, 2018:**
+   - Flatpak packaging of Nuvola CDK has changed. You may need to update your Bash aliases.
+   - Installation instructions were simplified.
+* **January 19th, 2018:**
   - Nuvola uses GNOME Platform 3.26.
   - The *master* branch of CDK contains dependencies to build [ValaCEF](https://github.com/tiliado/valacef).
   - The *master* branch of CDK includes [JavaScript Standard Code Style](https://standardjs.com/) checker (a command `standard`).
@@ -28,15 +30,8 @@ Installation
 -----------
 
 * [Install Flatpak and XDG Desktop Portal](https://nuvola.tiliado.eu/nuvola/)
-* Add GNOME SDK repository and install GNOME Platform & SDK:
-
-````
-flatpak remote-add --from gnome https://sdk.gnome.org/gnome.flatpakrepo
-flatpak install gnome org.gnome.Platform//3.26
-flatpak install gnome org.gnome.Sdk//3.26
-````
-
-* Add Nuvola Flatpak repository: `flatpak remote-add --from nuvola https://dl.tiliado.eu/flatpak/nuvola.flatpakrepo`
+* Add Flathub repository: `flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo`
+* Add Nuvola Flatpak repository: `flatpak remote-add nuvola https://dl.tiliado.eu/flatpak/nuvola.flatpakrepo`
 * Then install Nuvola CDK from the *master* or *stable* branch.
 * From the master branch - `flatpak install nuvola eu.tiliado.NuvolaCdk//master`
 * From the stable branch - `flatpak install nuvola eu.tiliado.NuvolaCdk//stable`
