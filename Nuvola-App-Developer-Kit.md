@@ -13,6 +13,7 @@ Changelog
 
 In case you come here again later, this will help you to find out what has changed since then.
 
+* **September 15th, 2018:** Flatpak packaging of Nuvola ADK has changed. You may need to update your Bash aliases.
 * **June 4th, 2018:** The fact that you need to enter the Nuvola ADK environment before using `nuvolasdk` and `nuvolaruntime` commands is now explicitly written.
 * **February 11th, 2018:**
   - A `nuvolaruntime` command is now used to load a web app script from the current directory. Previously, `nuvola -a ...` was used to load scripts.
@@ -77,15 +78,15 @@ echo "Hello :-)" > hello.txt
 It is convenient to set following aliases (e.g. in `~/.bash_aliases`):
 
 ```
-alias nuvolaadk="flatpak run --command=bash -d --persist= --filesystem=~/projects/nuvola-apps eu.tiliado.NuvolaAdk"
-alias nuvolaadk-terminal="flatpak run -d --persist= --filesystem=~/projects/nuvola-apps eu.tiliado.NuvolaAdk"
+alias nuvola-adk="flatpak run --filesystem=~/projects/nuvola-apps eu.tiliado.NuvolaAdk"
+alias nuvola-adk-terminal="flatpak run --command=lxterminal --filesystem=~/projects/nuvola-apps eu.tiliado.NuvolaAdk"
 
 ```
 
 In a new shell (or after `source ~/.bash_aliases`), you can type
 
-  * `nuvolaadk` to launch Bash from Nuvola ADK environment but in the current terminal emulator,
-  * or `nuvolaadk-terminal` to launch LxTerminal inside Nuvola ADK environment.
+  * `nuvola-adk` to launch Bash from Nuvola ADK environment but in the current terminal emulator,
+  * or `nuvola-adk-terminal` to launch LxTerminal inside Nuvola ADK environment.
 
 It might be helpful to configure Bash in the ADK:
 
@@ -103,14 +104,14 @@ $ . ~/.bashrc
 
 I recommend going through [Service Integration Tutorial](https://tiliado.github.io/nuvolaplayer/development/apps/tutorial.html), which provides information on how to use Nuvola SDK and to create web app scripts.
 
-  * Enter the the Nuvola ADK environment first, e.g. with the `nuvolaadk` alias.
+  * Enter the the Nuvola ADK environment first, e.g. with the `nuvola-adk` alias.
   * Type `nuvolasdk --help` to see available commands.
   * Then use `nuvolasdk` as you need.
 
 Running Nuvola Apps
 -------------------
 
-  * Enter the the Nuvola ADK environment first, e.g. with the `nuvolaadk` alias.
+  * Enter the the Nuvola ADK environment first, e.g. with the `nuvola-adk` alias.
   * Type `nuvolaruntime -D` to run a web app script from the current directory.
   * Type `nuvolaruntime -D -a ~/projects/nuvola-apps/MY-APP` to run an app with from the `~/projects/nuvola-apps/MY-APP` directory.
   * Use `export NUVOLA_USE_CEF=true` if you wish to set the Chromium engine as the default.
