@@ -52,8 +52,8 @@ Installation
 
 ````
 flatpak remote-add --from gnome https://sdk.gnome.org/gnome.flatpakrepo
-flatpak install gnome org.gnome.Platform//3.26
-flatpak install gnome org.gnome.Sdk//3.26
+flatpak install gnome org.gnome.Platform//3.28
+flatpak install gnome org.gnome.Sdk//3.28
 ````
 
 * Add Nuvola Flatpak repository: `flatpak remote-add --from nuvola https://dl.tiliado.eu/flatpak/nuvola.flatpakrepo`
