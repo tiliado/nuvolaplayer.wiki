@@ -13,6 +13,7 @@ Changelog
 
 In case you come here again later, this will help you to find out what has changed since then.
 
+* **November 10th, 2018**: Nuvola ADK no longer ships LxTerminal.
 * **September 15th, 2018:** Flatpak packaging of Nuvola ADK has changed. You may need to update your Bash aliases.
 * **June 4th, 2018:** The fact that you need to enter the Nuvola ADK environment before using `nuvolasdk` and `nuvolaruntime` commands is now explicitly written.
 * **February 11th, 2018:**
@@ -73,20 +74,16 @@ cd ~/projects/nuvola-apps
 echo "Hello :-)" > hello.txt
 ```
 
-### Set Bash aliases and launch the ADK
+### Set Bash alias and launch the ADK
 
-It is convenient to set following aliases (e.g. in `~/.bash_aliases`):
+It is convenient to set a following alia (e.g. in `~/.bash_aliases`):
 
 ```
 alias nuvola-adk="flatpak run --filesystem=~/projects/nuvola-apps eu.tiliado.NuvolaAdk"
-alias nuvola-adk-terminal="flatpak run --command=lxterminal --filesystem=~/projects/nuvola-apps eu.tiliado.NuvolaAdk"
 
 ```
 
-In a new shell (or after `source ~/.bash_aliases`), you can type
-
-  * `nuvola-adk` to launch Bash from Nuvola ADK environment but in the current terminal emulator,
-  * or `nuvola-adk-terminal` to launch LxTerminal inside Nuvola ADK environment.
+In a new shell (or after `source ~/.bash_aliases`), you can type `nuvola-adk` to launch Bash from Nuvola ADK environment but in the current terminal emulator.
 
 It might be helpful to configure Bash in the ADK:
 
