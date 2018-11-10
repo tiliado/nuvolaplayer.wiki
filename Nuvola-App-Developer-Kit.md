@@ -13,7 +13,9 @@ Changelog
 
 In case you come here again later, this will help you to find out what has changed since then.
 
-* **November 10th, 2018**: Nuvola ADK no longer ships LxTerminal.
+* **November 10th, 2018**:
+  * Nuvola ADK no longer ships LxTerminal.
+  * Nuvola ADK installation instructions were updated to use Flathub repository instead of GNOME SDK repository (deprecated).
 * **September 15th, 2018:** Flatpak packaging of Nuvola ADK has changed. You may need to update your Bash aliases.
 * **June 4th, 2018:** The fact that you need to enter the Nuvola ADK environment before using `nuvolasdk` and `nuvolaruntime` commands is now explicitly written.
 * **February 11th, 2018:**
@@ -48,18 +50,12 @@ Having trouble? Are these instructions confusing? Do have a question? We'd like 
 Installation
 -----------
 
-* [Install Flatpak and XDG Desktop Portal](https://nuvola.tiliado.eu/#!nuvola!ubuntu!)
-* Add GNOME SDK repository and install GNOME Platform & SDK:
-
-````
-flatpak remote-add --from gnome https://sdk.gnome.org/gnome.flatpakrepo
-flatpak install gnome org.gnome.Platform//3.28
-flatpak install gnome org.gnome.Sdk//3.28
-````
-
-* Add Nuvola Flatpak repository: `flatpak remote-add --from nuvola https://dl.tiliado.eu/flatpak/nuvola.flatpakrepo`
-* Then install Nuvola ADK from the stable branch - `flatpak install nuvola eu.tiliado.NuvolaAdk//stable`
-* or from the master branch - `flatpak install nuvola eu.tiliado.NuvolaAdk//master`
+* [Install Flatpak and XDG Desktop Portal](https://nuvola.tiliado.eu/nuvola/)
+* Add Flathub repository: `flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo`
+* Add Nuvola Flatpak repository: `flatpak remote-add nuvola https://dl.tiliado.eu/flatpak/nuvola.flatpakrepo`
+* Then install Nuvola ADK from the *master* or *stable* branch.
+* From the stable branch - `flatpak install nuvola eu.tiliado.NuvolaAdk//stable`
+* From the master branch - `flatpak install nuvola eu.tiliado.NuvolaAdk//master`
 
 Running and set-up
 ------------------
