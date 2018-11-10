@@ -17,6 +17,7 @@ Changelog
 
 In case you come here again later, this will help you to find out what has changed since then.
 
+* **November 10th, 2018**: Nuvola CDK no longer ships LxTerminal.
 * **September 15th, 2018:**
    - Flatpak packaging of Nuvola CDK has changed. You may need to update your Bash aliases.
    - Installation instructions were simplified.
@@ -52,19 +53,15 @@ git clone git@github.com:tiliado/nuvolaplayer.git nuvola
 git clone git@github.com:tiliado/nuvolasdk.git nuvolasdk
 ```
 
-### Set Bash aliases and launch the CDK
+### Set Bash alias and launch the CDK
 
-It is convenient to set following aliases (e.g. in `~/.bash_aliases`): 
+It is convenient to set a following alias (e.g. in `~/.bash_aliases`): 
 
 ```
 alias nuvola-cdk="flatpak run -d --filesystem=~/projects eu.tiliado.NuvolaCdk"
-alias nuvola-cdk-terminal="flatpak run -d --command=lxterminal --filesystem=~/projects eu.tiliado.NuvolaCdk"
 ```
 
-In a new shell (or after `source ~/.bash_aliases`), you can type
-
-  * `nuvola-cdk` to launch Bash from Nuvola CDK environment but in the current terminal emulator,
-  * or `nuvola-cdk-terminal` to launch LxTerminal inside Nuvola CDK environment.
+In a new shell (or after `source ~/.bash_aliases`), you can type `nuvola-cdk` to launch Bash from Nuvola CDK environment but in the current terminal emulator.
 
 It might be helpful to configure Bash in the CDK:
 
