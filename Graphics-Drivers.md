@@ -3,7 +3,7 @@ NVidia Proprietary Drivers
 
 Flatpak applications cannot simply use the proprietary driver from your system because they are sandboxed. It is necessary to install a corresponding **Nvidia driver extension for Flatpak**, which are available on Flathub.
 
-If your system happens to have **a recent release of Flatpak and GNOME Software**, the corresponding extension should be **installed automatically** when you run `flatpak update` or perform update from GNOME Software. However, I don't know exactly which versions are needed and older ones were buggy.
+If your system happens to have **a recent release of Flatpak and GNOME Software**, the corresponding extension should be **installed automatically** when you run `flatpak update` or perform an update from GNOME Software. However, I don't know exactly which versions are needed and older ones were buggy.
 
 ### Changes
 
@@ -43,15 +43,15 @@ The key is to have matching versions on your system as well as corresponding Nvi
         org.freedesktop.Platform.GL.nvidia-381-09 
         org.freedesktop.Platform.GL.nvidia-381-22
 
- 3. Find out the **version of Nvidia driver on your system**. It's `381.22` in the example below and the corresponding Nvidia flatpak runtime is `...GL.nvidia-381-22` (a dot replaced with a dash). *Note: There might also be `...GL32.nvidia-381-22` but  don't intstall that, it's for 32bit system.*
+ 3. Find out the **version of Nvidia driver on your system**. It's `381.22` in the example below and the corresponding Nvidia flatpak runtime is `...GL.nvidia-381-22` (a dot replaced with a dash). *Note: There might also be `...GL32.nvidia-381-22` but  don't install that, it's for 32bit system.*
     
         $ cat /sys/module/nvidia/version
         381.22
 
  4. Now let's make sure that the version on your system matches the version of the Nvidia driver flatpak runtime.
-      - If there is a Nvidia flatpak runtime that matches the version of your system Nvidia driver, install it:
+      - If there is an Nvidia flatpak runtime that matches the version of your system Nvidia driver, install it:
             
             $ flatpak install flathub org.freedesktop.Platform.GL.nvidia-381-22
 
       - If the version of your system Nvidia driver is higher than any of the available Nvidia flatpak runtimes, [create an issue in Nuvola bug tracker](https://github.com/tiliado/nuvolaruntime/issues/new?template=bug-report.md) unless it has already been created.
-      - Otherwise, please upgrade the driver on your system to the latest version that is supported by flatpak (`381.22` in the example above) and install the corresponding flatpak runtime (see the first bullet point above).
+      - Otherwise, please upgrade the driver on your system to the latest version that is supported by flatpak (`381.22` in the example above) and install the corresponding flatpak runtime (see the first bullet point above). If you cannot upgrade the driver (e. g. because of a complex Tensorflow or CUDA set-up), [create an issue in Nuvola bug tracker](https://github.com/tiliado/nuvolaruntime/issues/new?template=bug-report.md) to find out what other options are possible in your case.
