@@ -55,3 +55,55 @@ The key is to have matching versions on your system as well as corresponding Nvi
 
       - If the version of your system Nvidia driver is higher than any of the available Nvidia flatpak runtimes, [create an issue in Nuvola bug tracker](https://github.com/tiliado/nuvolaruntime/issues/new?template=bug-report.md) unless it has already been created.
       - Otherwise, please upgrade the driver on your system to the latest version that is supported by flatpak (`381.22` in the example above) and install the corresponding flatpak runtime (see the first bullet point above). If you cannot upgrade the driver (e. g. because of a complex Tensorflow or CUDA set-up), [create an issue in Nuvola bug tracker](https://github.com/tiliado/nuvolaruntime/issues/new?template=bug-report.md) to find out what other options are possible in your case.
+
+### Host driver as unmanaged extension
+
+You can use your host drivers inside Flatpak sandbox as an unmanaged extension ([Using host Nvidia driver with Flatpak](https://blog.tingping.se/2018/08/26/flatpak-host-extensions.html)).
+
+**First, find out what is your Nvidia driver version:**
+
+```
+$ cat /sys/module/nvidia/version
+418.40.04
+$ flatpak --gl-drivers
+nvidia-418-40-04
+default
+host
+```
+
+In this example, the driver version is `418.40.04` and the driver name for Flatpak is `nvidia-418-40-04`.
+
+**Then download a package or an archive containing the same driver as used on your system.**
+
+This example is based on [a real Nvidia CUDA installation](https://github.com/tiliado/nuvolaruntime/issues/513) where the user downloaded a [libnvidia-gl-418_418.40.04-0ubuntu1_amd64.deb package](https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/libnvidia-gl-418_418.40.04-0ubuntu1_amd64.deb) and unpacked the deb file to find a `data.tar.xz` archive inside.
+
+**Next, create and populate a directory `~/.local/share/flatpak/extension/org.freedesktop.Platform.GL.<flatpak driver name>/x86_64/1.4`.**
+
+Replace `<flatpak driver name>` with the proper Flatpak driver name. In this example, the path is `~/.local/share/flatpak/extension/org.freedesktop.Platform.GL.nvidia-418-40-04/x86_64/1.4`.
+
+The structure of the directory is as follows:
+
+```
+[~/.local/share/flatpak/extension/org.freedesktop.
+Platform.GL.<flatpak driver name>/x86_64/1.4]
+├── glvnd
+│   └── egl_vendor.d
+│       └── 10_nvidia.json
+├── lib
+│   ├── libGLX_nvidia.so.X.Y
+│   └── All libs omitted for brevity…
+└── vulkan
+    └── icd.d
+        └── nvidia_icd.json
+```
+
+In this example, the content of the directory was populated from the `data.tar.xz` archive mentioned earlier.
+
+* The content of `glvnd` comes from `data.tar.xz/usr/share/glvnd`.
+* The content of `vulkan` comes from `data.tar.xz/usr/share/vulkan`.
+* The content of `lib` comes from `data.tar.xz/usr/lib/x86_64-linux-gnu`.
+
+**Finally, test that it works.**
+
+* Run `flatpak run --command=ls org.gnome.Platform//3.32 -lhR /usr/lib/x86_64-linux-gnu/GL`. If the directory is not empty, the driver might be recognized.
+* Run Nuvola.
