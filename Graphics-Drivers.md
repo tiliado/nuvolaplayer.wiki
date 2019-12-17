@@ -105,5 +105,5 @@ In this example, the content of the directory was populated from the `data.tar.x
 
 **Finally, test that it works.**
 
-* Run `flatpak run --command=ls org.gnome.Platform//3.32 -lhR /usr/lib/x86_64-linux-gnu/GL`. If the directory is not empty, the driver might be recognized.
+* Run `flatpak run --command=ls org.gnome.Platform//3.34 -lhR /usr/lib/x86_64-linux-gnu/GL`. If the directory is not empty, the driver might be recognized.
 * Run Nuvola.
