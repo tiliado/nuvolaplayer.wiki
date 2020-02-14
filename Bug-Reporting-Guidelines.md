@@ -57,7 +57,8 @@ Precisely describe
 ### Debugging Output
 
 1. Start Nuvola with enabled logging:
-     - Run `flatpak run  eu.tiliado.NuvolaAppXXX --debug` in the second terminal window.
+     - Run `flatpak run --command=nuvola eu.tiliado.Nuvola --debug` in the first terminal window.
+     - Then run `flatpak run  eu.tiliado.NuvolaAppXXX --debug` in the second terminal window
      - Replace `NuvolaAppXXX` with the real application id, e.g. `NuvolaAppDeezer`. If you don't know the app id, type `NuvolaApp` and then the Tab key twice to list available options.
 
 2. If there is a line "Nuvola Apps instance is already running and will be activated", close all Nuvola Apps instances and return to the step 1.
