@@ -4,7 +4,7 @@ Info for Users
 * [Bug Reporting Guidelines](./Bug-Reporting-Guidelines): How to report bugs and issues.
 * [Graphics Drivers](./Graphics-Drivers): How to install nvidia graphics driver for flatpak.
 * [GTK Themes](./GTK-Themes): How to install GTK+ themes for Flatpak.
-* [Problems with media keys](./Media-Keys)
+* [Problems with media keys](./Fixing-Hardware-Media-Keys)
 
 Info for Downstream
 -------------------
