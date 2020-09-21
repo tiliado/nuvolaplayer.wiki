@@ -4,6 +4,7 @@ For Users
 * [Bug Reporting Guidelines](./Bug-Reporting-Guidelines)
 * [Graphics Drivers](./Graphics-Drivers)
 * [GTK Themes](./GTK-Themes)
+* [Problems with media keys](./Media-Keys)
 
 For Downstream
 -------------------
