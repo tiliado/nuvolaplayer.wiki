@@ -1,4 +1,4 @@
-In Chome version 73 direct support for hardware media keys was added.  This can cause issues with media key handling by other desktop applications, including Nuvola.
+In Chrome version 73 direct support for hardware media keys was added.  This can cause issues with media key handling by other desktop applications, including Nuvola.
 
 If you are having issues, try disabling "Hardware Media Key Handling", relaunching Chrome, and testing Nuvola
 
