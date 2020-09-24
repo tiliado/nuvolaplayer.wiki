@@ -17,6 +17,14 @@ If your system happens to have **a recent release of Flatpak and GNOME Software*
 
 ### Instructions
 
+Although flatpak graphics drivers should be automatically installed, you might want to try these commands first:
+
+```
+flatpak update --system && flatpak update --user
+```
+
+If your issue persist, continue reading.
+
 The key is to have matching versions on your system as well as corresponding Nvidia flatpak runtime.
 
  1. Find out the name of **Flathub remote**. It is printed in the first column (`flathub` in the example below).
