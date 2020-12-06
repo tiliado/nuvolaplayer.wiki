@@ -1,0 +1,3 @@
+### Feature in master - ADK
+
+👏 The feature landed in [the master branch](https://github.com/tiliado/nuvolaplayer) of Nuvola Player and is already available in the master branch of [📦 Nuvola ADK](https://github.com/tiliado/nuvolaplayer/wiki/Nuvola-App-Developer-Kit) flatpak package. It will be included in the next stable release [Nuvola 4.20](https://github.com/tiliado/nuvolaplayer/issues/679) scheduled for 🚀2020-12-27.
