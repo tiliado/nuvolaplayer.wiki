@@ -1,3 +1,7 @@
+### Bug fix in master
+
+🐛 The bug has been fixed in the development branch and will be released in Nuvola Player 4.21 (see #688). Thanks for reporting the issue :+1:
+
 ### Feature in master - ADK
 
 📌 The feature has landed in [the master branch](https://github.com/tiliado/nuvolaplayer) of Nuvola Player and is already available in the master branch of [📦 Nuvola ADK](https://github.com/tiliado/nuvolaplayer/wiki/Nuvola-App-Developer-Kit) flatpak package. `flatpak run --command=nuvolaruntime eu.tiliado.NuvolaAdk//master -V` should show `Version 4.20.0-dev?` or later. It will be included in the next stable release [Nuvola 4.20](https://github.com/tiliado/nuvolaplayer/issues/679) scheduled for 🚀2020-12-27.
