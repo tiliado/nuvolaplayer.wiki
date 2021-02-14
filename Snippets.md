@@ -9,3 +9,7 @@
 ### Script fixed - stable & master
 
 🐛 The bug has been fixed in **Bandcamp script version 2.3.4** (4-g9766db5). It's already available in [📦 the Nuvola Player flatpak repository](https://nuvola.tiliado.eu/app/bandcamp/) (both stable and development branches). Thanks for reporting the issue :+1:
+
+### Script feature - stable & master
+
+🍬 The feature was added to **Audible script version 1.0.1** (1-ge6895c3). It's already available in [📦 the Nuvola Player flatpak repository](https://nuvola.tiliado.eu/app/audible/) (both stable and development branches). Thanks for reporting the issue :+1:
